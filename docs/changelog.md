@@ -3,6 +3,7 @@
 ## November 2026
 ##### 🌟 Enhancements
 
+- 🧹🔌 Get connector versions from the Confluent Hub API instead of the kafka-docker-playground-connect README [#10688](https://github.com/vdesabou/kafka-docker-playground/issues/10688)
 - 👾🌍 Add Multi-Region Clusters example and topic create --replica-placement [#10686](https://github.com/vdesabou/kafka-docker-playground/issues/10686)
 - 👾📬 Add Queues for Kafka (share groups) example and playground share-group command [#10684](https://github.com/vdesabou/kafka-docker-playground/issues/10684)
 - 👾📈 Add New Relic Metrics Sink Fully Managed Connector example [#10681](https://github.com/vdesabou/kafka-docker-playground/issues/10681)

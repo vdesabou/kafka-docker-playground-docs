@@ -42,6 +42,13 @@ Number of partitions for the topic. (default is 1)
 
 ✅ Do nothing, and succeed, when the topic already exists (default: fail)
 
+#### `--replica-placement FILE`
+
+🌍 Replica placement JSON file (Multi-Region Clusters: replicas, observers, observerPromotionPolicy), set as topic config confluent.placement.constraints
+
+Every broker needs a broker.rack. Comments are not allowed in the file.  
+See https://docs.confluent.io/platform/current/multi-dc-deployments/multi-region.html#replica-placement
+
 #### `--cluster CLUSTER`
 
 🌍 Cluster to use in an mdc-\* environment (us or europe)
@@ -58,6 +65,7 @@ Default: the `PLAYGROUND_CLUSTER` environment variable, else the value set with 
 playground topic create --topic atopic
 playground topic create --topic atopic --nb-partitions 8 --config retention.ms=30000 --config cleanup.policy=compact
 playground topic create --topic atopic --if-not-exists
+playground topic create --topic orders --replica-placement placement.json --config min.insync.replicas=2
 
 ```
 

@@ -3,6 +3,8 @@
 ## November 2026
 ##### 🌟 Enhancements
 
+- 👾💾 Add Tiered Storage with MinIO example [#10700](https://github.com/vdesabou/kafka-docker-playground/issues/10700)
+- 🧠☁️ analyze logs: report Tiered Storage upload failures (INFO lines of the broker) [#10698](https://github.com/vdesabou/kafka-docker-playground/issues/10698)
 - 👾📜 Add Schema Registry migration rules and CSFLE with a local KMS examples [#10696](https://github.com/vdesabou/kafka-docker-playground/issues/10696)
 - 👾🔐 Add Oracle JDBC and CDC source examples with Kerberos authentication [#10692](https://github.com/vdesabou/kafka-docker-playground/issues/10692)
 - 🧹🗑️ Remove the AMPS and Marketo source examples: their connectors are no longer on Confluent Hub [#10690](https://github.com/vdesabou/kafka-docker-playground/issues/10690)

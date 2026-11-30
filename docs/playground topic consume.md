@@ -198,6 +198,28 @@ record is valid base64 of printable utf-8)
 
 📜 Also print the key and value schemas registered for the topic
 
+#### `--deserializer-property DESERIALIZER-PROPERTY`
+
+🧬 Deserializer configuration (key=value), passed with `--property` to the avro, json-schema or protobuf console consumer
+
+Data contracts: use.latest.with.metadata=application.major.version=1 (a consumer pinned to a major version, migration rules run), rule.executors._default_.param.`<name>`=`<value>`...
+
+🎓 Tip: you can pass multiple parameters by specifying `--deserializer-property` multiple times
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Repeatable:     |  ✓ Yes
+
+#### `--env ENV`
+
+🌱 Environment variable (NAME=value) of the console consumer, e.g. `LOCAL_SECRET`=`<base64 key>` to decrypt the fields encrypted with the local KMS
+
+🎓 Tip: you can pass multiple variables by specifying `--env` multiple times
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Repeatable:     |  ✓ Yes
+
 #### `--cluster CLUSTER`
 
 🌍 Cluster to use in an mdc-\* environment (us or europe)
@@ -212,6 +234,10 @@ Default: the `PLAYGROUND_CLUSTER` environment variable, else the value set with 
 
 ```bash
 playground topic consume --topic filestream --min-expected-messages 2 --timeout 30
+```
+
+```bash
+playground topic consume --topic orders --deserializer-property use.latest.with.metadata=application.major.version=1
 ```
 
 ## Example output

@@ -351,6 +351,29 @@ See docs: https://docs.confluent.io/platform/current/schema-registry/connect.htm
 | Repeatable:     |  ✓ Yes
 | Allowed Values: | `scrub.invalid.names=true`, `enhanced.avro.schema.support=true`, `connect.meta.data=false`, `object.additional.properties=false`, `use.optional.for.nonrequired=true`, `ignore.default.for.nullables=true`, `generalized.sum.type.support=true`, `enhanced.protobuf.schema.support=true`, `generate.index.for.unions=false`, `int.for.enums=true`, `optional.for.nullables=true`, `generate.struct.for.nulls=true`, `wrapper.for.nullables=true`, `wrapper.for.raw.primitives=false`
 
+#### `--serializer-property SERIALIZER-PROPERTY`
+
+🧬 Serializer configuration (key=value), passed with `--property` to the avro, json-schema or protobuf console producer
+
+Data contracts: use.latest.with.metadata=application.major.version=2, latest.compatibility.strict=false,  
+rule.executors._default_.param.`<name>`=`<value>` (KMS credentials of an ENCRYPT rule)...
+
+🎓 Tip: you can pass multiple parameters by specifying `--serializer-property` multiple times
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Repeatable:     |  ✓ Yes
+
+#### `--env ENV`
+
+🌱 Environment variable (NAME=value) of the console producer, e.g. `LOCAL_SECRET`=`<base64 key>` for the local KMS of client-side field level encryption
+
+🎓 Tip: you can pass multiple variables by specifying `--env` multiple times
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Repeatable:     |  ✓ Yes
+
 #### `--producer-property PRODUCER-PROPERTY`
 
 🔩 Producer configuration parameters to use

@@ -14,6 +14,11 @@ subject without a rule of its own:
 Set it to NONE when you deliberately want to register an incompatible  
 schema, typically to reproduce what it does to consumers downstream.
 
+Data contracts: `--compatibility-group` application.major.version only  
+checks a new schema against the versions with the same value of that  
+metadata property, so a new major version (with migration rules) can be  
+incompatible with the previous one.
+
 ## Usage
 
 ```bash
@@ -51,6 +56,10 @@ Schema Registry compatibility rule
 | Required:       | ✓ Yes
 | Allowed Values: | `BACKWARD`, `BACKWARD_TRANSITIVE`, `FORWARD`, `FORWARD_TRANSITIVE`, `FULL`, `FULL_TRANSITIVE`, `NONE`
 
+#### `--compatibility-group METADATA-PROPERTY`
+
+🧩 Compatibility group (data contracts): only the schemas with the same value of this metadata property are checked for compatibility, e.g. application.major.version
+
 #### `--context CONTEXT`
 
 🗂️ Schema Registry context (.europe, or europe): every call goes to /contexts/`<context>`/…
@@ -75,6 +84,10 @@ playground schema set-compatibility --subject orders-value --compatibility NONE
 
 ```bash
 playground schema set-compatibility --global --compatibility FULL
+```
+
+```bash
+playground schema set-compatibility --subject orders-value --compatibility BACKWARD --compatibility-group application.major.version
 ```
 
 

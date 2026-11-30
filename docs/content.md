@@ -544,8 +544,8 @@ Using Multi-Data-Center setup with 🇺🇸 and 🇪🇺 clusters
 
 ## 👾 Other Playgrounds
 
-- 🧠 [CLI examples](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/cli) &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI ok](https://img.shields.io/badge/4/4-ok!-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/46202709900/job/141158318101)  
-- 🍪 [Deep dive labs](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/deep-dive-labs): the hands-on labs of the [Deep dives](https://kafka-docker-playground.io/#/deep-dives), with assertions on the outputs the pages quote &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI fail](https://img.shields.io/badge/35/36-fail!-red)](https://github.com/vdesabou/kafka-docker-playground/issues/10674)  [![CP 8.4.1](https://img.shields.io/badge/1/36-CP%208.4.1-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/46093151671/job/140818461261) 
+- 🧠 [CLI examples](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/cli) &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI ok](https://img.shields.io/badge/4/4-ok!-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/46327732719/job/141550299206)  
+- 🍪 [Deep dive labs](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/deep-dive-labs): the hands-on labs of the [Deep dives](https://kafka-docker-playground.io/#/deep-dives), with assertions on the outputs the pages quote &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI ok](https://img.shields.io/badge/36/36-ok!-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/46093151671/job/140818459322)  [![CP 8.4.1](https://img.shields.io/badge/1/36-CP%208.4.1-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/46093151671/job/140818461261) 
 
 ## ☁️ Confluent Cloud
 

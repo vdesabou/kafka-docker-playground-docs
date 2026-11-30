@@ -31,6 +31,10 @@ playground broker COMMAND
 - [health](playground%20broker%20health) - 🩺 Check the health of the cluster
 - [metrics](playground%20broker%20metrics) - 📈 Display the key JMX metrics of the brokers
 - [rolling-restart](playground%20broker%20rolling-restart) - 🔄 Restart the brokers one by one, like a rolling upgrade
+- [scram](playground%20broker%20scram) - 🧂 SCRAM credentials of the users
+  - [delete](playground%20broker%20scram%20delete) - 🗑️ Remove the SCRAM credential of a user for a mechanism
+  - [list](playground%20broker%20scram%20list) - 📋 List the users and their SCRAM mechanisms
+  - [set](playground%20broker%20scram%20set) - 🔑 Add or replace the SCRAM credential of a user for a mechanism
 - [start](playground%20broker%20start) - ▶️ Start a broker stopped with `playground broker stop`
 - [stop](playground%20broker%20stop) - 🛑 Stop a broker
 - [transactions](playground%20broker%20transactions) - 💱 Transaction commands

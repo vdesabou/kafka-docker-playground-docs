@@ -369,13 +369,17 @@ Example: `--producer-property` "max.request.size=990485760" `--producer-property
 
 🏋️ Record size in bytes, eg. 1048576 for 1MB
 
-📢 If size is \> 1Mb, `--producer-property` max.request.size and topic max.message.bytes will be automatically set to support the record size.
+📢 If size is \> 1Mb, `--producer-property` max.request.size and topic max.message.bytes will be automatically set to support the record size (`--keep-size-limits` to keep them, and reproduce RecordTooLargeException).
 
 Note that `--no-null` will be used when this option is set
 
 | Attributes      | &nbsp;
 |-----------------|-------------
 | Default Value:  | `0`
+
+#### `--keep-size-limits`
+
+🧱 With a `--record-size` above 1Mb, keep the max.request.size of the producer and the max.message.bytes of the topic as they are, instead of raising them: to reproduce RecordTooLargeException (on the producer, or from the broker)
 
 #### `--transactional-id TRANSACTIONAL-ID`
 

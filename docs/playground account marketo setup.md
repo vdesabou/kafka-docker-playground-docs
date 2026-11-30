@@ -1,6 +1,6 @@
 # playground account marketo setup
 
-🛠️ Validate and store the Marketo account of the Marketo examples (connect-marketo-source, fm-marketo-sink)
+🛠️ Validate and store the Marketo account of the Marketo example (fm-marketo-sink)
 
 Takes `MARKETO_ENDPOINT_URL`, `MARKETO_CLIENT_ID` and `MARKETO_CLIENT_SECRET` from the environment, then the secrets store, else asks  
 for them (secrets without echo), puts them in the form the examples use,  

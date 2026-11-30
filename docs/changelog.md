@@ -3,6 +3,7 @@
 ## November 2026
 ##### 🌟 Enhancements
 
+- 👾🔐 Add Oracle JDBC and CDC source examples with Kerberos authentication [#10692](https://github.com/vdesabou/kafka-docker-playground/issues/10692)
 - 🧹🗑️ Remove the AMPS and Marketo source examples: their connectors are no longer on Confluent Hub [#10690](https://github.com/vdesabou/kafka-docker-playground/issues/10690)
 - 🧹🔌 Get connector versions from the Confluent Hub API instead of the kafka-docker-playground-connect README [#10688](https://github.com/vdesabou/kafka-docker-playground/issues/10688)
 - 👾🌍 Add Multi-Region Clusters example and topic create --replica-placement [#10686](https://github.com/vdesabou/kafka-docker-playground/issues/10686)

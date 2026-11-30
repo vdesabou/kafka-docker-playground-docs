@@ -3,6 +3,7 @@
 ## November 2026
 ##### 🌟 Enhancements
 
+- 👾📈 Add New Relic Metrics Sink Fully Managed Connector example [#10681](https://github.com/vdesabou/kafka-docker-playground/issues/10681)
 - 🧠🕹️ playground run menu: esc keeps values, help per entry, keys, colors [#10677](https://github.com/vdesabou/kafka-docker-playground/issues/10677)
 - 🧠📨 playground mq put|get|wait: send, browse and count the messages of IBM MQ, RabbitMQ, MQTT, ActiveMQ and Solace [#10649](https://github.com/vdesabou/kafka-docker-playground/issues/10649)
 - 🧠🚧 debug block-traffic --both-ways, --duration and --isolate: symmetric partitions, a cut that heals by itself, one container cut from all the others [#10647](https://github.com/vdesabou/kafka-docker-playground/issues/10647)

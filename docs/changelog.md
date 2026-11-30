@@ -3,6 +3,7 @@
 ## November 2026
 ##### 🌟 Enhancements
 
+- 👾🗂️ Add RBAC Cluster Registry example and playground rbac cluster-registry command [#10702](https://github.com/vdesabou/kafka-docker-playground/issues/10702)
 - 👾💾 Add Tiered Storage with MinIO example [#10700](https://github.com/vdesabou/kafka-docker-playground/issues/10700)
 - 🧠☁️ analyze logs: report Tiered Storage upload failures (INFO lines of the broker) [#10698](https://github.com/vdesabou/kafka-docker-playground/issues/10698)
 - 👾📜 Add Schema Registry migration rules and CSFLE with a local KMS examples [#10696](https://github.com/vdesabou/kafka-docker-playground/issues/10696)

@@ -3,6 +3,7 @@
 ## November 2026
 ##### 🌟 Enhancements
 
+- 👾📡 Add client metrics (KIP-714) example and playground client-metrics command [#10706](https://github.com/vdesabou/kafka-docker-playground/issues/10706)
 - 👾🎟️ Add delegation tokens example and playground broker delegation-token command [#10704](https://github.com/vdesabou/kafka-docker-playground/issues/10704)
 - 👾🗂️ Add RBAC Cluster Registry example and playground rbac cluster-registry command [#10702](https://github.com/vdesabou/kafka-docker-playground/issues/10702)
 - 👾💾 Add Tiered Storage with MinIO example [#10700](https://github.com/vdesabou/kafka-docker-playground/issues/10700)

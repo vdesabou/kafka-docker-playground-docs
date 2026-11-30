@@ -3,6 +3,7 @@
 ## November 2026
 ##### 🌟 Enhancements
 
+- 🧹🗑️ Remove the AMPS and Marketo source examples: their connectors are no longer on Confluent Hub [#10690](https://github.com/vdesabou/kafka-docker-playground/issues/10690)
 - 🧹🔌 Get connector versions from the Confluent Hub API instead of the kafka-docker-playground-connect README [#10688](https://github.com/vdesabou/kafka-docker-playground/issues/10688)
 - 👾🌍 Add Multi-Region Clusters example and topic create --replica-placement [#10686](https://github.com/vdesabou/kafka-docker-playground/issues/10686)
 - 👾📬 Add Queues for Kafka (share groups) example and playground share-group command [#10684](https://github.com/vdesabou/kafka-docker-playground/issues/10684)

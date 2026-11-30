@@ -27,6 +27,15 @@ playground rbac role-binding list [OPTIONS]
 | Attributes      | &nbsp;
 |-----------------|-------------
 | Allowed Values: | `kafka`, `schema-registry`, `connect`, `ksqldb`
+| Conflicts With: | `--cluster-name`
+
+#### `--cluster-name CLUSTER-NAME`
+
+🏷️ Only list role bindings of this cluster of the cluster registry (scope {"clusterName": "`<name>`"})
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Conflicts With: | `--scope`
 
 #### `--verbose, -v`
 
@@ -44,6 +53,10 @@ playground rbac role-binding list --principal User:connectorSA
 
 ```bash
 playground rbac role-binding list --scope schema-registry
+```
+
+```bash
+playground rbac role-binding list --principal User:alice --cluster-name playground-kafka
 ```
 
 

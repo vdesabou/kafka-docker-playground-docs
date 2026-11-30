@@ -220,6 +220,18 @@ Data contracts: use.latest.with.metadata=application.major.version=1 (a consumer
 |-----------------|-------------
 | Repeatable:     |  ✓ Yes
 
+#### `--consumer-property CONSUMER-PROPERTY`
+
+🔩 Consumer configuration (key=value) of the console consumer, on top of the security of the environment (it takes precedence over it)
+
+Example: `--consumer-property` 'sasl.jaas.config=org.apache.kafka.common.security.scram.ScramLoginModule required username="`<token id>`" password="`<hmac>`" tokenauth="true";' (a client that logs in with a delegation token)
+
+🎓 Tip: you can pass multiple parameters by specifying `--consumer-property` multiple times
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Repeatable:     |  ✓ Yes
+
 #### `--cluster CLUSTER`
 
 🌍 Cluster to use in an mdc-\* environment (us or europe)

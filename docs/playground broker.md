@@ -3,6 +3,8 @@
 🖥️ Broker commands
 
 - **config**: read and change dynamic broker configs
+- **scram**: SCRAM credentials of the users
+- **delegation-token**: create, describe, renew and expire delegation tokens
 - **health**: brokers down, partition problems, KRaft quorum
 - **stop / start**: stop (or kill) a broker, start it again
 - **rolling-restart**: restart the brokers one by one, safely
@@ -27,6 +29,11 @@ playground broker COMMAND
   - [delete](playground%20broker%20config%20delete) - 🗑️ Remove a dynamic broker config
   - [get](playground%20broker%20config%20get) - 🔎 Display dynamic broker configs
   - [set](playground%20broker%20config%20set) - ⚙️ Set a dynamic broker config
+- [delegation-token](playground%20broker%20delegation-token) - 🎟️ Delegation tokens
+  - [create](playground%20broker%20delegation-token%20create) - 🆕 Create a delegation token
+  - [describe](playground%20broker%20delegation-token%20describe) - 🔎 Describe the delegation tokens
+  - [expire](playground%20broker%20delegation-token%20expire) - ⌛ Expire a delegation token
+  - [renew](playground%20broker%20delegation-token%20renew) - 🔁 Renew a delegation token
 - [describe](playground%20broker%20describe) - 🗺️ Describe the cluster
 - [health](playground%20broker%20health) - 🩺 Check the health of the cluster
 - [metrics](playground%20broker%20metrics) - 📈 Display the key JMX metrics of the brokers

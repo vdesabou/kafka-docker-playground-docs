@@ -49,6 +49,18 @@ Subject:orders-value, Connector:my-sink, TransactionalId:my-tx, Cluster:kafka-cl
 | Attributes      | &nbsp;
 |-----------------|-------------
 | Allowed Values: | `kafka`, `schema-registry`, `connect`, `ksqldb`
+| Conflicts With: | `--cluster-name`
+
+#### `--cluster-name CLUSTER-NAME`
+
+🏷️ Name of a cluster of the cluster registry (playground rbac cluster-registry register): the role binding  
+uses {"clusterName": "`<name>`"} as scope instead of the cluster ids
+
+ℹ️ Conflicts with `--scope`
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Conflicts With: | `--scope`
 
 #### `--verbose, -v`
 

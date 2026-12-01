@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔐 Add JDBC SQL Server source example with Kerberos authentication [#10725](https://github.com/vdesabou/kafka-docker-playground/issues/10725)
 - 👾🚦 Add connection limits and connection rate quotas example and playground quota --ip [#10723](https://github.com/vdesabou/kafka-docker-playground/issues/10723)
 - 👾🔄 Add consumer rebalance protocol (KIP-848) example and playground consumer-group consume [#10721](https://github.com/vdesabou/kafka-docker-playground/issues/10721)
 - 👾🗳️ Add Eligible Leader Replicas (KIP-966) example and playground broker feature [#10719](https://github.com/vdesabou/kafka-docker-playground/issues/10719)

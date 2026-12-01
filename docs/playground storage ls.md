@@ -38,7 +38,7 @@ s3://bucket/prefix, gs://bucket/prefix, az://account/container/prefix, hdfs://[u
 
 #### `--endpoint ENDPOINT`
 
-🔌 Endpoint of an S3 compatible store, with an s3:// `--url` (http://minio:9000)
+🔌 Endpoint of an S3 compatible store, with an s3:// `--url` (http://minio:9000), or of Azurite, with an az:// `--url` (http://azurite:10000/devstoreaccount1)
 
 #### `--prefix PREFIX`
 
@@ -88,6 +88,10 @@ playground storage ls --url gs://my-bucket/topics --include "partition=0/"
 
 ```bash
 playground storage ls --url hdfs://namenode:9000/topics
+```
+
+```bash
+playground storage ls --url az://devstoreaccount1/mycontainer/topics --endpoint http://azurite:10000/devstoreaccount1
 ```
 
 ## Example output

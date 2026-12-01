@@ -14,6 +14,10 @@ playground consumer-group list [OPTIONS]
 
 🚦 Also display the state of each group (Stable, Empty, PreparingRebalance...)
 
+#### `--type`
+
+🧬 Also display the type of each group: classic (classic rebalance protocol) or consumer (KIP-848 consumer rebalance protocol)
+
 #### `--verbose, -v`
 
 🐞 Show command being ran.
@@ -36,6 +40,10 @@ playground consumer-group list
 
 ```bash
 playground consumer-group list --state
+```
+
+```bash
+playground consumer-group list --type
 ```
 
 ## Example output

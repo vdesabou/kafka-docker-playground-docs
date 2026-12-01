@@ -5,10 +5,13 @@
 - **config**: read and change dynamic broker configs
 - **scram**: SCRAM credentials of the users
 - **delegation-token**: create, describe, renew and expire delegation tokens
+- **feature**: feature levels: get, upgrade, downgrade (kafka-features)
 - **health**: brokers down, partition problems, KRaft quorum
 - **stop / start**: stop (or kill) a broker, start it again
 - **rolling-restart**: restart the brokers one by one, safely
 - **transactions**: list transactions, find and abort hanging ones
+- **balancer**: status of Self-Balancing
+- **remove**: remove a broker: Self-Balancing drains it
 - **describe**: brokers, KRaft quorum, feature levels, API versions
 - **metrics**: key JMX metrics of each broker
 
@@ -25,6 +28,8 @@ playground broker COMMAND
 
 ## Kafka commands
 
+- [balancer](playground%20broker%20balancer) - ⚖️ Self-Balancing Clusters commands
+  - [status](playground%20broker%20balancer%20status) - ⚖️ Status of the balancer
 - [config](playground%20broker%20config) - ⚙️ Dynamic broker config commands
   - [delete](playground%20broker%20config%20delete) - 🗑️ Remove a dynamic broker config
   - [get](playground%20broker%20config%20get) - 🔎 Display dynamic broker configs
@@ -35,8 +40,13 @@ playground broker COMMAND
   - [expire](playground%20broker%20delegation-token%20expire) - ⌛ Expire a delegation token
   - [renew](playground%20broker%20delegation-token%20renew) - 🔁 Renew a delegation token
 - [describe](playground%20broker%20describe) - 🗺️ Describe the cluster
+- [feature](playground%20broker%20feature) - 🏷️ Feature levels of the cluster
+  - [downgrade](playground%20broker%20feature%20downgrade) - ⬇️ Finalize a lower level of a feature (kafka-features downgrade)
+  - [get](playground%20broker%20feature%20get) - 🔎 Finalized and supported levels of the features
+  - [upgrade](playground%20broker%20feature%20upgrade) - ⬆️ Finalize a higher level of a feature (kafka-features upgrade)
 - [health](playground%20broker%20health) - 🩺 Check the health of the cluster
 - [metrics](playground%20broker%20metrics) - 📈 Display the key JMX metrics of the brokers
+- [remove](playground%20broker%20remove) - 🧹 Remove a broker with Self-Balancing
 - [rolling-restart](playground%20broker%20rolling-restart) - 🔄 Restart the brokers one by one, like a rolling upgrade
 - [scram](playground%20broker%20scram) - 🧂 SCRAM credentials of the users
   - [delete](playground%20broker%20scram%20delete) - 🗑️ Remove the SCRAM credential of a user for a mechanism

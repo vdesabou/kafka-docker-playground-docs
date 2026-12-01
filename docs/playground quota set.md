@@ -62,6 +62,22 @@ connector-producer-`<connector>`-`<task>` for a source.
 |-----------------|-------------
 | Conflicts With: | `--client-id`, `--connector`
 
+#### `--ip IP`
+
+🌐 Client IP address (connection_creation_rate quota of the connections from that IP)
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Conflicts With: | `--user`, `--client-id`, `--connector`, `--all-users`, `--all-client-ids`, `--all-ips`
+
+#### `--all-ips`
+
+🌐 Default connection_creation_rate quota of all client IPs (used by the IPs without their own quota)
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Conflicts With: | `--user`, `--client-id`, `--connector`, `--all-users`, `--all-client-ids`, `--ip`
+
 #### `--producer-byte-rate BYTES`
 
 📤 Produce bandwidth, in bytes per second, per broker (producer_byte_rate)
@@ -77,6 +93,10 @@ connector-producer-`<connector>`-`<task>` for a source.
 #### `--controller-mutation-rate RATE`
 
 🧬 Partitions created or deleted per second (controller_mutation_rate)
+
+#### `--connection-creation-rate RATE`
+
+🔌 New connections per second from a client IP, per broker (connection_creation_rate, with `--ip` or `--all-ips` only)
 
 #### `--verbose, -v`
 
@@ -104,6 +124,10 @@ playground quota set --client-id my-producer --producer-byte-rate 10240
 
 ```bash
 playground quota set --all-users --request-percentage 50
+```
+
+```bash
+playground quota set --ip 172.18.0.5 --connection-creation-rate 2
 ```
 
 ## Example output

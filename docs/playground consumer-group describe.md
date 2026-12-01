@@ -29,6 +29,18 @@ playground consumer-group describe [OPTIONS]
 
 🧑‍🤝‍🧑 Display members of the group and their assigned partitions
 
+#### `--wait-for-members NB`
+
+⏳ Wait until the group has at least this number of members, then show them (requires `--group`)
+
+#### `--max-wait SECONDS`
+
+⏱️ Max time in seconds to wait with `--wait-for-members` (default is 60)
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Default Value:  | `60`
+
 #### `--verbose, -v`
 
 🐞 Show command being ran.
@@ -47,6 +59,10 @@ Default: the `PLAYGROUND_CLUSTER` environment variable, else the value set with 
 
 ```bash
 playground consumer-group describe --group connect-http-sink
+```
+
+```bash
+playground consumer-group describe --group my-app --wait-for-members 3
 ```
 
 ```bash

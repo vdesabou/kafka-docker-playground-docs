@@ -58,6 +58,22 @@ connector-producer-`<connector>`-`<task>` for a source.
 |-----------------|-------------
 | Conflicts With: | `--client-id`, `--connector`
 
+#### `--ip IP`
+
+🌐 Client IP address (connection_creation_rate quota of the connections from that IP)
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Conflicts With: | `--user`, `--client-id`, `--connector`, `--all-users`, `--all-client-ids`, `--all-ips`
+
+#### `--all-ips`
+
+🌐 Default connection_creation_rate quota of all client IPs (used by the IPs without their own quota)
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Conflicts With: | `--user`, `--client-id`, `--connector`, `--all-users`, `--all-client-ids`, `--ip`
+
 #### `--producer-byte-rate`
 
 📤 Only remove producer_byte_rate
@@ -73,6 +89,10 @@ connector-producer-`<connector>`-`<task>` for a source.
 #### `--controller-mutation-rate`
 
 🧬 Only remove controller_mutation_rate
+
+#### `--connection-creation-rate`
+
+🔌 Only remove connection_creation_rate
 
 #### `--verbose, -v`
 
@@ -96,6 +116,10 @@ playground quota delete --connector filestream-sink
 
 ```bash
 playground quota delete --all-users --request-percentage
+```
+
+```bash
+playground quota delete --ip 172.18.0.5
 ```
 
 

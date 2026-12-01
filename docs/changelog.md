@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🚨 Add Control Center alerts example and playground control-center alerts [#10737](https://github.com/vdesabou/kafka-docker-playground/issues/10737)
 - 👾🔐 Add JDBC SQL Server sink and Debezium SQL Server examples with Kerberos authentication [#10735](https://github.com/vdesabou/kafka-docker-playground/issues/10735)
 - 👾🪣 Add Azure Blob Storage Sink and Source examples with Azurite (no Azure account) [#10731](https://github.com/vdesabou/kafka-docker-playground/issues/10731)
 - 🧠📜 container logs --no-follow: read the whole log into a pipe or a file [#10727](https://github.com/vdesabou/kafka-docker-playground/issues/10727)

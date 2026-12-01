@@ -83,8 +83,7 @@ playground container logs [OPTIONS]
 
 🔢 Number of lines to show from the end of the logs, or "all"
 
-Default is 200, or all when `--since`, `--errors`, or `--grep` with `--no-follow` is used, and with `--no-follow` when the  
-output goes to a pipe or a file (a script: | grep, $(...), \> file)
+Default is 200, or all when `--since`, `--errors`, or `--grep` with `--no-follow` is used
 
 | Attributes      | &nbsp;
 |-----------------|-------------

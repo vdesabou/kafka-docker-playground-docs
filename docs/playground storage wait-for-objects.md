@@ -38,7 +38,7 @@ s3://bucket/prefix, gs://bucket/prefix, az://account/container/prefix, hdfs://[u
 
 #### `--endpoint ENDPOINT`
 
-🔌 Endpoint of an S3 compatible store, with an s3:// `--url` (http://minio:9000), or of Azurite, with an az:// `--url` (http://azurite:10000/devstoreaccount1)
+🔌 Endpoint of an S3 compatible store, with an s3:// `--url` (http://minio:9000)
 
 #### `--prefix PREFIX`
 

@@ -56,25 +56,9 @@ connector-producer-`<connector>`-`<task>` for a source.
 |-----------------|-------------
 | Conflicts With: | `--client-id`, `--connector`
 
-#### `--ip IP`
-
-🌐 Client IP address (connection_creation_rate quota of the connections from that IP)
-
-| Attributes      | &nbsp;
-|-----------------|-------------
-| Conflicts With: | `--user`, `--client-id`, `--connector`, `--all-users`, `--all-client-ids`, `--all-ips`
-
-#### `--all-ips`
-
-🌐 Default connection_creation_rate quota of all client IPs (used by the IPs without their own quota)
-
-| Attributes      | &nbsp;
-|-----------------|-------------
-| Conflicts With: | `--user`, `--client-id`, `--connector`, `--all-users`, `--all-client-ids`, `--ip`
-
 #### `--json`
 
-📗 Print the quotas as JSON (one object per entity: user, client_id, ip, quotas), and nothing else
+📗 Print the quotas as JSON (one object per entity: user, client_id, quotas), and nothing else
 
 #### `--verbose, -v`
 
@@ -106,10 +90,6 @@ playground quota get --user client --client-id my-app
 
 ```bash
 playground quota get --json | jq '.[] | select(.client_id != null) | .quotas'
-```
-
-```bash
-playground quota get --ip 172.18.0.5
 ```
 
 

@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔐 Add JDBC MariaDB source and sink examples with Kerberos authentication [#10742](https://github.com/vdesabou/kafka-docker-playground/issues/10742)
 - 👾🔐 Add Elasticsearch sink example with Kerberos authentication [#10740](https://github.com/vdesabou/kafka-docker-playground/issues/10740)
 - 👾🚨 Add Control Center alerts example and playground control-center alerts [#10737](https://github.com/vdesabou/kafka-docker-playground/issues/10737)
 - 👾🔐 Add JDBC SQL Server sink and Debezium SQL Server examples with Kerberos authentication [#10735](https://github.com/vdesabou/kafka-docker-playground/issues/10735)

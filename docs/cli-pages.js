@@ -276,6 +276,8 @@ window.KDP_CLI_PAGES = [
   "/playground%20container%20ssh",
   "/playground%20container%20update",
   "/playground%20container",
+  "/playground%20control-center%20alerts",
+  "/playground%20control-center",
   "/playground%20cp-changelog",
   "/playground%20db%20cdc-check",
   "/playground%20db%20sql",

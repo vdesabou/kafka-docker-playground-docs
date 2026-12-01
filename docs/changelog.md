@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🗳️ Add Eligible Leader Replicas (KIP-966) example and playground broker feature [#10719](https://github.com/vdesabou/kafka-docker-playground/issues/10719)
 - 👾⚖️ Add Self-Balancing Clusters example and playground broker balancer / broker remove [#10717](https://github.com/vdesabou/kafka-docker-playground/issues/10717)
 - 👾🔐 Add Debezium PostgreSQL source example with Kerberos authentication [#10715](https://github.com/vdesabou/kafka-docker-playground/issues/10715)
 - 👾🔐 Add JDBC PostgreSQL source and sink examples with Kerberos authentication [#10713](https://github.com/vdesabou/kafka-docker-playground/issues/10713)

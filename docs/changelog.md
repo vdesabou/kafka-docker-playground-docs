@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔐 Add Oracle JDBC sink, Oracle 21 JDBC and Oracle 21 CDC examples with Kerberos authentication [#10744](https://github.com/vdesabou/kafka-docker-playground/issues/10744)
 - 👾🔐 Add JDBC MariaDB source and sink examples with Kerberos authentication [#10742](https://github.com/vdesabou/kafka-docker-playground/issues/10742)
 - 👾🔐 Add Elasticsearch sink example with Kerberos authentication [#10740](https://github.com/vdesabou/kafka-docker-playground/issues/10740)
 - 👾🚨 Add Control Center alerts example and playground control-center alerts [#10737](https://github.com/vdesabou/kafka-docker-playground/issues/10737)

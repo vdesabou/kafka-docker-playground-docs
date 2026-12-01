@@ -14,6 +14,10 @@
 - 🧹☕ Remove the -Ddynamic.worker.config.file=/dev/null workaround of CP 7.8.0/7.8.1 [#10711](https://github.com/vdesabou/kafka-docker-playground/issues/10711)
 - 👾🔗 Add bidirectional and source-initiated cluster link examples and playground cluster-link command [#10709](https://github.com/vdesabou/kafka-docker-playground/issues/10709)
 
+##### 🐛 Bugs
+
+- 🐛🔐 Oracle Kerberos examples are skipped in CI: switch the worker to JDK 21 instead of exit 111 [#10728](https://github.com/vdesabou/kafka-docker-playground/issues/10728)
+
 ## November 2026
 ##### 🌟 Enhancements
 

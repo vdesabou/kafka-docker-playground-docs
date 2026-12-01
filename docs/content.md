@@ -553,7 +553,7 @@ Using Multi-Data-Center setup with 🇺🇸 and 🇪🇺 clusters
 ## 👾 Other Playgrounds
 
 - 🧠 [CLI examples](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/cli) &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI ok](https://img.shields.io/badge/4/4-ok!-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/46327732719/job/141550299206)  
-- 🍪 [Deep dive labs](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/deep-dive-labs): the hands-on labs of the [Deep dives](https://kafka-docker-playground.io/#/deep-dives), with assertions on the outputs the pages quote &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI fail](https://img.shields.io/badge/23/36-fail!-red)](https://github.com/vdesabou/kafka-docker-playground/issues/)  
+- 🍪 [Deep dive labs](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/deep-dive-labs): the hands-on labs of the [Deep dives](https://kafka-docker-playground.io/#/deep-dives), with assertions on the outputs the pages quote &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI fail](https://img.shields.io/badge/35/36-fail!-red)](https://github.com/vdesabou/kafka-docker-playground/issues/10708)  
 
 ## ☁️ Confluent Cloud
 

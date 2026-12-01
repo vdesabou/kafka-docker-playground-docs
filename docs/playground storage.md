@@ -24,8 +24,13 @@ from the example script, then from the playground secrets
 (`AWS_ACCESS_KEY_ID`, `GCP_KEYFILE_CONTENT`, `AZURE_ACCOUNT_KEY`).
 
 🌐 With `--url`, any location: s3://bucket/prefix (with `--endpoint` for  
-MinIO), gs://bucket/prefix, az://account/container/prefix,  
-hdfs://[user@]namenode:9000/path, sftp://user:password@host:22/path.
+MinIO), gs://bucket/prefix, az://account/container/prefix (with  
+`--endpoint` for Azurite), hdfs://[user@]namenode:9000/path,  
+sftp://user:password@host:22/path.
+
+🧪 Azurite (the Azure Storage emulator): an Azure Blob sink with store.url  
+is read at that endpoint, and the development account devstoreaccount1  
+needs no key (its key is public).
 
 🎓 Tip: in an example script, use 'storage wait-for-objects' instead of a  
 fixed sleep, then 'storage cat' instead of a download + 'tools  

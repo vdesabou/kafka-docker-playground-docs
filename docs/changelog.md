@@ -16,6 +16,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🎛️ KRaft controllers: inter.broker.listener.name is a listener the brokers do not have [#10733](https://github.com/vdesabou/kafka-docker-playground/issues/10733)
 - 🐛🔐 Oracle Kerberos examples are skipped in CI: switch the worker to JDK 21 instead of exit 111 [#10728](https://github.com/vdesabou/kafka-docker-playground/issues/10728)
 
 ## November 2026

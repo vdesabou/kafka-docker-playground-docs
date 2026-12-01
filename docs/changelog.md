@@ -1,5 +1,11 @@
 # 📜 Change Log
 
+## December 2026
+##### 🌟 Enhancements
+
+- 👾🔗 Add bidirectional and source-initiated cluster link examples and playground cluster-link command [#10709](https://github.com/vdesabou/kafka-docker-playground/issues/10709)
+
+
 ## November 2026
 ##### 🌟 Enhancements
 

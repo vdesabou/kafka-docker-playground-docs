@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠📜 container logs --no-follow: read the whole log into a pipe or a file [#10727](https://github.com/vdesabou/kafka-docker-playground/issues/10727)
 - 👾🔐 Add JDBC SQL Server source example with Kerberos authentication [#10725](https://github.com/vdesabou/kafka-docker-playground/issues/10725)
 - 👾🚦 Add connection limits and connection rate quotas example and playground quota --ip [#10723](https://github.com/vdesabou/kafka-docker-playground/issues/10723)
 - 👾🔄 Add consumer rebalance protocol (KIP-848) example and playground consumer-group consume [#10721](https://github.com/vdesabou/kafka-docker-playground/issues/10721)

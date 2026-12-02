@@ -27,6 +27,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛☸️ CFK: compose hostnames with a domain do not resolve, tcp+udp ports clash, entrypoint / command items are split on ';' [#10781](https://github.com/vdesabou/kafka-docker-playground/issues/10781)
 - 🐛☸️ CFK drops the named volumes of the compose override: the Kerberos examples cannot share keytabs and ticket caches between pods [#10770](https://github.com/vdesabou/kafka-docker-playground/issues/10770)
 - 🐛🔐 wait\_for\_datagen\_connector\_to\_inject\_data never sees the tasks finish on 2way-ssl (plain http curl on the Connect REST API) [#10768](https://github.com/vdesabou/kafka-docker-playground/issues/10768)
 - 🐛🧑‍🎓 academy-areas.sh lab exceeds the 60 min limit of a CI script on podman: split it by support area [#10764](https://github.com/vdesabou/kafka-docker-playground/issues/10764)

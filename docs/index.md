@@ -10,6 +10,14 @@ playground [OPTIONS] COMMAND
 
 🌍 Cluster used by the topic, consumer-group, connector, schema, broker and quota commands in an mdc-\* environment (us or europe) when `--cluster` is not set
 
+#### `PLAYGROUND_AGENT`
+
+🤖 1: agent mode (on by default under Claude Code, which sets CLAUDECODE=1), 0: off. Logs are not followed, no editor, no clipboard, repro bootstrap implies `--no-run`, and an environment is not started over the containers of another checkout
+
+#### `PLAYGROUND_ALLOW_OTHER_SESSION_STOP`
+
+🤖 Agent mode only: 1 lets a run stop the containers of another checkout, kill-all (container-kill-all-before-run) and CFK port-forwards of another session
+
 ### Essentials
 
 - [doctor](playground%20doctor) - 🩺 Check that the container engine is ready for the playground

@@ -23,6 +23,9 @@
 
 ##### 🐛 Bugs
 
+- 🐛🧑‍🎓 academy-areas.sh lab exceeds the 60 min limit of a CI script on podman: split it by support area [#10764](https://github.com/vdesabou/kafka-docker-playground/issues/10764)
+- 🐛☸️ container change-jdk on CFK with podman: k3d cannot find the image it built (localhost/ prefix) [#10763](https://github.com/vdesabou/kafka-docker-playground/issues/10763)
+- 🐛🔐 Oracle 21 Kerberos examples write sqlnet.ora where Oracle 21c does not read it (read-only Oracle home) [#10762](https://github.com/vdesabou/kafka-docker-playground/issues/10762)
 - 🐛⚖️ Self-Balancing on sasl-plain, sasl-scram, sasl-ssl and 2way-ssl: controllers without the listener of the brokers [#10748](https://github.com/vdesabou/kafka-docker-playground/issues/10748)
 - 🐛🎛️ KRaft controllers: inter.broker.listener.name is a listener the brokers do not have [#10733](https://github.com/vdesabou/kafka-docker-playground/issues/10733)
 - 🐛🔐 Oracle Kerberos examples are skipped in CI: switch the worker to JDK 21 instead of exit 111 [#10728](https://github.com/vdesabou/kafka-docker-playground/issues/10728)

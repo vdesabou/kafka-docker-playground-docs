@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🔎 Agent docs check: quoted flags, imported subcommands, family table, AGENTS.md [#10776](https://github.com/vdesabou/kafka-docker-playground/issues/10776)
 - 🧠📚 Slimmer CLAUDE.md, AGENTS.md for other agents, docs for every skill [#10774](https://github.com/vdesabou/kafka-docker-playground/issues/10774)
 - 🧠🤖 Claude Code guardrails: hooks, agent mode of the CLI, agent docs check [#10772](https://github.com/vdesabou/kafka-docker-playground/issues/10772)
 - 👾🔐 Add Control Center SSO (OIDC with Keycloak) example [#10746](https://github.com/vdesabou/kafka-docker-playground/issues/10746)

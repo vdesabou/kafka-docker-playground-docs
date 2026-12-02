@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🎯 run-tests.sh: re-run a CI test only when what it runs changed (per-script fingerprint) [#10787](https://github.com/vdesabou/kafka-docker-playground/issues/10787)
 - 👾🛡️ Add Confluent Gateway example and topic produce|consume --bootstrap-server [#10785](https://github.com/vdesabou/kafka-docker-playground/issues/10785)
 - 🧠🚑 kdp-ci-fix skill in the repository [#10778](https://github.com/vdesabou/kafka-docker-playground/issues/10778)
 - 🧠🔎 Agent docs check: quoted flags, imported subcommands, family table, AGENTS.md [#10776](https://github.com/vdesabou/kafka-docker-playground/issues/10776)

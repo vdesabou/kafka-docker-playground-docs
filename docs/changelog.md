@@ -27,6 +27,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🔐 Elasticsearch Kerberos example fails on podman: the connector asks for HTTP/elasticsearch (reverse DNS short name), not in the KDC [#10783](https://github.com/vdesabou/kafka-docker-playground/issues/10783)
 - 🐛☸️ CFK: compose hostnames with a domain do not resolve, tcp+udp ports clash, entrypoint / command items are split on ';' [#10781](https://github.com/vdesabou/kafka-docker-playground/issues/10781)
 - 🐛☸️ CFK drops the named volumes of the compose override: the Kerberos examples cannot share keytabs and ticket caches between pods [#10770](https://github.com/vdesabou/kafka-docker-playground/issues/10770)
 - 🐛🔐 wait\_for\_datagen\_connector\_to\_inject\_data never sees the tasks finish on 2way-ssl (plain http curl on the Connect REST API) [#10768](https://github.com/vdesabou/kafka-docker-playground/issues/10768)

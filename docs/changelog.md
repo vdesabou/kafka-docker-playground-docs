@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔀 Add Confluent Cloud client switchover example (Confluent Cloud Gateway) [#10796](https://github.com/vdesabou/kafka-docker-playground/issues/10796)
 - 👾🏷️ Add Confluent Cloud Stream Catalog example (schema field tags, business metadata) [#10795](https://github.com/vdesabou/kafka-docker-playground/issues/10795)
 - 👾🤝 Add Confluent Cloud Stream Sharing example [#10794](https://github.com/vdesabou/kafka-docker-playground/issues/10794)
 - 👾🧊 Add Confluent Cloud Tableflow example [#10793](https://github.com/vdesabou/kafka-docker-playground/issues/10793)

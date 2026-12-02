@@ -3,6 +3,9 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🏷️ Add Confluent Cloud Stream Catalog example (schema field tags, business metadata) [#10795](https://github.com/vdesabou/kafka-docker-playground/issues/10795)
+- 👾🤝 Add Confluent Cloud Stream Sharing example [#10794](https://github.com/vdesabou/kafka-docker-playground/issues/10794)
+- 👾🧊 Add Confluent Cloud Tableflow example [#10793](https://github.com/vdesabou/kafka-docker-playground/issues/10793)
 - 👾🔒 Add FIPS 140-3 example (Confluent Server and KRaft controllers) [#10789](https://github.com/vdesabou/kafka-docker-playground/issues/10789)
 - 🧠🎯 run-tests.sh: re-run a CI test only when what it runs changed (per-script fingerprint) [#10787](https://github.com/vdesabou/kafka-docker-playground/issues/10787)
 - 👾🛡️ Add Confluent Gateway example and topic produce|consume --bootstrap-server [#10785](https://github.com/vdesabou/kafka-docker-playground/issues/10785)

@@ -394,13 +394,11 @@ Using Multi-Data-Center setup with 🇺🇸 and 🇪🇺 clusters
   - With [PLAINTEXT](https://github.com/vdesabou/kafka-docker-playground/tree/master/environment/mdc-plaintext)
 - ♻️ [Cluster Linking](https://github.com/vdesabou/kafka-docker-playground/tree/master/multi-data-center/cluster-linking): destination-initiated link with consumer offset sync, auto-create mirror topics, sink connector migration, a bidirectional link (active-active, prefixes) and a source-initiated link (source behind a firewall) :multi-data-center/cluster-linking:
 - 🔗 [Schema Linking](https://github.com/vdesabou/kafka-docker-playground/tree/master/multi-data-center/schema-linking) :multi-data-center/schema-linking:
-- 🚪 [Confluent Gateway](https://github.com/vdesabou/kafka-docker-playground/tree/master/multi-data-center/confluent-gateway): routing through a gateway route, client switchover from the us to the europe cluster with the client configuration unchanged, and authentication swapping (SASL/PLAIN at the gateway, wrong password refused) :multi-data-center/confluent-gateway:
 
 With Confluent Cloud:
 
 - ♻️ Confluent Replicator [OnPrem to Confluent Cloud examples](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/replicator) (strings, Avro, Schema Registry with basic auth) :ccloud/replicator:
 - 🌎️ [Apache Mirror Maker 2](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/mirrormaker2) :ccloud/mirrormaker2:
-- 🚪 [Client switchover to Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/client-switchover): Confluent Cloud Gateway moves a route from a self-managed cluster to Confluent Cloud, the client keeps its bootstrap and credentials (authentication swapping to the API key) :ccloud/client-switchover:
 
 Monitoring: 📊 `--enable-jmx-grafana` works with the `mdc-plaintext` examples above: Kafka cluster, Kafka Connect cluster (Replicator, MirrorMaker 2 connectors), Cluster Linking and Kafka Lag Exporter dashboards, for each cluster
 
@@ -427,7 +425,6 @@ Monitoring: 📊 `--enable-jmx-grafana` works with the `mdc-plaintext` examples 
 
 - [Explicit Topic-Subject Associations](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/explicit-topic-subject-associations): native (STRONG) and shared (WEAK) schemas linked to topics with `confluent.value.association` (CP 8.4+) :schema-registry/explicit-topic-subject-associations:
 - [How to use Data Contracts](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/data-contracts): CEL rules, metadata, migration rules (`UPGRADE` / `DOWNGRADE` across `application.major.version` compatibility groups) and client-side field level encryption with a local KMS :schema-registry/data-contracts:
-- [Stream Catalog on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/stream-catalog): tags on a topic and on a schema field, business metadata values, search by tag and by attribute value with `playground topic tag` and `playground topic business-metadata` :ccloud/stream-catalog:
 - [kafka-avro-console-producer recipes](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/kafka-avro-console-producer): an optional field (Avro union), a String key with an Avro value :schema-registry/kafka-avro-console-producer:
 - [Multiple Event Types in the Same Topic](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/multiple-event-types-in-topic) ![not tested](https://img.shields.io/badge/CI-not%20tested!-violet)
 - 🕹 [AVRO examples](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/schema-format-avro) including a JAVA producer :other/schema-format-avro:
@@ -476,8 +473,6 @@ All the examples below run their statements with `playground ksqldb sql`, and wa
 
 - [Flink SQL with Kafka](https://github.com/vdesabou/kafka-docker-playground/tree/master/flink/flink-sql-kafka): streaming and batch Flink SQL on Kafka topics with `playground flink sql|list-jobs|cancel` :flink/flink-sql-kafka:
 - [Flink SQL on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/flink-sql-kafka): a compute pool and Flink SQL statements on Confluent Cloud topics with `playground flink sql|list-jobs|cancel --environment ccloud` :ccloud/flink-sql-kafka:
-- [Stream Sharing on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/stream-sharing): share a topic and its schema subject by email with `confluent stream-share provider invite create`, describe, list, resend and revoke the share :ccloud/stream-sharing:
-- [Tableflow on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/tableflow): a topic materialized as an Iceberg table in Confluent Managed Storage, read through the Iceberg REST Catalog and with a Flink snapshot query :ccloud/tableflow:
 
 ### 🧑‍💻 Clients
 
@@ -546,7 +541,6 @@ Using Multi-Data-Center setup with 🇺🇸 and 🇪🇺 clusters
 - 🚦 [MDS centralized ACLs with RBAC](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/rbac-centralized-acls) centralized ACLs vs kafka-acls, DENY over a role binding, LDAP group ACLs :other/rbac-centralized-acls:
 - 🏷️ [RBAC cluster registry](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/rbac-cluster-registry): register the Kafka cluster by name in MDS (`playground rbac cluster-registry`), a role binding with `--cluster-name` instead of the cluster id, a user allowed through it and one denied, unregister :other/rbac-cluster-registry:
 - 🪪 [mTLS: a certificate renewal breaks the ACLs](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/mtls-principal-mapping) `ssl.principal.mapping.rules`, the principal of a renewed certificate falls back to the full DN :other/mtls-principal-mapping:
-- 🏛️ [FIPS 140-3 mode](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/fips): brokers and KRaft controllers with `enable.fips`, the Bouncy Castle FIPS providers and BCFKS keystores, TLSv1.3 / TLSv1.2 and FIPS cipher suites only; ChaCha20 and TLSv1.1 handshakes refused by the broker, on the 2way-ssl environment :other/fips:
 - 🎟️ [Delegation tokens](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/delegation-tokens): create, describe, renew and expire a token with `playground broker delegation-token`, a producer and a consumer that log in with it (SASL/SCRAM, `tokenauth="true"`), refused once it expired, on the sasl-scram environment :other/delegation-tokens:
 - 🎫 [Kerberos: the ticket expires, the client breaks at the next reconnect](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/kerberos-ticket-expiry) 3 minute tickets: keytab vs ticket cache (`kinit -R`), a keytab out of date, `connections.max.reauth.ms` :other/kerberos-ticket-expiry:
 - 🗝️ [Confluent Schema Registry Security Plugin](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/schema-registry-security-plugin) with Confluent Platform :other/schema-registry-security-plugin:

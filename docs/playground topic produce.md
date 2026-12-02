@@ -388,14 +388,6 @@ Example: `--producer-property` "max.request.size=990485760" `--producer-property
 |-----------------|-------------
 | Repeatable:     |  ✓ Yes
 
-#### `--bootstrap-server HOST:PORT`
-
-🔌 Bootstrap server of the console producer, instead of the broker of the environment: a proxy, a gateway (Confluent Gateway), a listener of another cluster
-
-The security of that endpoint goes in `--producer-property` (security.protocol, sasl.mechanism, sasl.jaas.config…).  
-Only the console producer uses it: the checks before it (topic exists, schema) still use the broker of the  
-environment (`--cluster` on mdc), so point it at the cluster behind the endpoint. Not with ccloud.
-
 #### `--record-size RECORD-SIZE`
 
 🏋️ Record size in bytes, eg. 1048576 for 1MB

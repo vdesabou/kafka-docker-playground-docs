@@ -23,6 +23,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛☸️ CFK drops the named volumes of the compose override: the Kerberos examples cannot share keytabs and ticket caches between pods [#10770](https://github.com/vdesabou/kafka-docker-playground/issues/10770)
 - 🐛🔐 wait\_for\_datagen\_connector\_to\_inject\_data never sees the tasks finish on 2way-ssl (plain http curl on the Connect REST API) [#10768](https://github.com/vdesabou/kafka-docker-playground/issues/10768)
 - 🐛🧑‍🎓 academy-areas.sh lab exceeds the 60 min limit of a CI script on podman: split it by support area [#10764](https://github.com/vdesabou/kafka-docker-playground/issues/10764)
 - 🐛☸️ container change-jdk on CFK with podman: k3d cannot find the image it built (localhost/ prefix) [#10763](https://github.com/vdesabou/kafka-docker-playground/issues/10763)

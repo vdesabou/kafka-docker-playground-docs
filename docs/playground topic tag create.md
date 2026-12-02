@@ -26,6 +26,16 @@ playground topic tag create [OPTIONS]
 |-----------------|-------------
 | Default Value:  | ``
 
+#### `--entity-types ENTITY-TYPES`
+
+🧩 Comma-separated entity types the tag applies to: kafka_topic,  
+sr_field, sr_schema, sr_record, cf_entity (any Confluent Cloud  
+entity)… Use kafka_topic,sr_field to tag topics and schema fields.
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Default Value:  | `kafka_topic`
+
 #### `--verbose, -v`
 
 🐞 Show command being ran.
@@ -34,6 +44,10 @@ playground topic tag create [OPTIONS]
 
 ```bash
 playground topic tag create --tag PII --description "Personally identifiable information"
+```
+
+```bash
+playground topic tag create --tag PII --entity-types kafka_topic,sr_field
 ```
 
 

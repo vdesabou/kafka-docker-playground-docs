@@ -26,6 +26,11 @@ playground topic tag add [OPTIONS]
 |-----------------|-------------
 | Required:       | ✓ Yes
 
+#### `--field FIELD`
+
+🧬 Field of the latest value schema of the topic (subject  
+`<topic>`-value), instead of the topic itself
+
 #### `--verbose, -v`
 
 🐞 Show command being ran.
@@ -34,6 +39,10 @@ playground topic tag add [OPTIONS]
 
 ```bash
 playground topic tag add --topic pageviews --tag PII
+```
+
+```bash
+playground topic tag add --topic pageviews --tag PII --field userid
 ```
 
 

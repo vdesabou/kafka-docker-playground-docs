@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🛡️ Add Confluent Gateway example and topic produce|consume --bootstrap-server [#10785](https://github.com/vdesabou/kafka-docker-playground/issues/10785)
 - 🧠🚑 kdp-ci-fix skill in the repository [#10778](https://github.com/vdesabou/kafka-docker-playground/issues/10778)
 - 🧠🔎 Agent docs check: quoted flags, imported subcommands, family table, AGENTS.md [#10776](https://github.com/vdesabou/kafka-docker-playground/issues/10776)
 - 🧠📚 Slimmer CLAUDE.md, AGENTS.md for other agents, docs for every skill [#10774](https://github.com/vdesabou/kafka-docker-playground/issues/10774)

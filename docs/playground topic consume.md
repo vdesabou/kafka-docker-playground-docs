@@ -232,6 +232,14 @@ Example: `--consumer-property` 'sasl.jaas.config=org.apache.kafka.common.securit
 |-----------------|-------------
 | Repeatable:     |  ✓ Yes
 
+#### `--bootstrap-server HOST:PORT`
+
+🔌 Bootstrap server of the console consumer, instead of the broker of the environment: a proxy, a gateway (Confluent Gateway), a listener of another cluster
+
+The security of that endpoint goes in `--consumer-property` (security.protocol, sasl.mechanism, sasl.jaas.config…).  
+Only the console consumer uses it: the checks before it (topic exists, schema, number of records) still use the  
+broker of the environment (`--cluster` on mdc), so point it at the cluster behind the endpoint. Not with ccloud.
+
 #### `--cluster CLUSTER`
 
 🌍 Cluster to use in an mdc-\* environment (us or europe)
@@ -250,6 +258,10 @@ playground topic consume --topic filestream --min-expected-messages 2 --timeout 
 
 ```bash
 playground topic consume --topic orders --deserializer-property use.latest.with.metadata=application.major.version=1
+```
+
+```bash
+playground topic consume --topic orders --bootstrap-server gateway:19092
 ```
 
 ## Example output

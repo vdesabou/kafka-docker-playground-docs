@@ -23,6 +23,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🔐 wait\_for\_datagen\_connector\_to\_inject\_data never sees the tasks finish on 2way-ssl (plain http curl on the Connect REST API) [#10768](https://github.com/vdesabou/kafka-docker-playground/issues/10768)
 - 🐛🧑‍🎓 academy-areas.sh lab exceeds the 60 min limit of a CI script on podman: split it by support area [#10764](https://github.com/vdesabou/kafka-docker-playground/issues/10764)
 - 🐛☸️ container change-jdk on CFK with podman: k3d cannot find the image it built (localhost/ prefix) [#10763](https://github.com/vdesabou/kafka-docker-playground/issues/10763)
 - 🐛🔐 Oracle 21 Kerberos examples write sqlnet.ora where Oracle 21c does not read it (read-only Oracle home) [#10762](https://github.com/vdesabou/kafka-docker-playground/issues/10762)

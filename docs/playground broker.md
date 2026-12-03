@@ -59,6 +59,7 @@ playground broker COMMAND
   - [describe](playground%20broker%20transactions%20describe) - 🔎 Describe a transactional id
   - [describe-producers](playground%20broker%20transactions%20describe-producers) - 🏭 Describe the active producers of a topic
   - [find-hanging](playground%20broker%20transactions%20find-hanging) - 🧟 Find hanging transactions
+  - [force-terminate](playground%20broker%20transactions%20force-terminate) - 💣 Force abort the ongoing transaction of a transactional id
   - [list](playground%20broker%20transactions%20list) - 📋 List the transactional ids
 
 

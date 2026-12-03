@@ -59,9 +59,15 @@ cfk-rbac environment (every connect/ example also runs with
 
 JavaScript, Python, Go, Rust, C/librdkafka, JMS, kcat)
 
+- governance: data governance, data contracts (CEL, migration and
+
+encryption rules), client-side field level and payload encryption  
+(CSFLE, CSPE) with clients and connectors, Stream Catalog tags and  
+business metadata, broker-side schema validation
+
 | Attributes      | &nbsp;
 |-----------------|-------------
-| Allowed Values: | `connect`, `ccloud`, `ksqldb`, `flink`, `schema-registry`, `rest-proxy`, `multi-data-center`, `other`, `operator`, `academy`, `environment`, `reproduction-models`, `security`, `broker`, `cfk`, `client`
+| Allowed Values: | `connect`, `ccloud`, `ksqldb`, `flink`, `schema-registry`, `rest-proxy`, `multi-data-center`, `other`, `operator`, `academy`, `environment`, `reproduction-models`, `security`, `broker`, `cfk`, `client`, `governance`
 
 #### `--limit LIMIT`
 
@@ -124,6 +130,14 @@ playground find-example --category security --limit 50
 
 ```bash
 playground find-example oauth --category security
+```
+
+```bash
+playground find-example --category governance
+```
+
+```bash
+playground find-example csfle --category governance
 ```
 
 ```bash

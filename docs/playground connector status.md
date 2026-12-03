@@ -6,6 +6,11 @@ The connector state, the state of each task, and for a failed task the
 full stack trace, which is the thing you actually need. Add `--verbose` to  
 see the underlying REST call.
 
+With CP 8.1+ (KIP-891), the plugin version the connector and its tasks  
+run ('🔢 plugin version: 1.7.15', 'version' in `--json`), with a warning  
+when they differ: a version change in progress (connector.plugin.version),  
+or workers with different plugins installed.
+
 ☁️ Fully managed: supported (custom connectors too)
 
 ## Usage

@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔢 Add several versions of a connector plugin on one worker (KIP-891) example, plugin version in playground connector status [#10840](https://github.com/vdesabou/kafka-docker-playground/issues/10840)
 - 👾🌊 Add Kafka Streams rebalance protocol (KIP-1071) example, playground streams group and group-config [#10831](https://github.com/vdesabou/kafka-docker-playground/issues/10831)
 - 🧠💱 playground broker transactions force-terminate (KIP-939), and why a two-phase commit example is not possible yet [#10830](https://github.com/vdesabou/kafka-docker-playground/issues/10830)
 - 👾🔏 Add HTTP V2 Sink Fully Managed Connector CSFLE and CSPE example [#10827](https://github.com/vdesabou/kafka-docker-playground/issues/10827)

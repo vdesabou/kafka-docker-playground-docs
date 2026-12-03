@@ -5,8 +5,9 @@
 Sets "connector.plugin.version" in the config of the connector (or removes  
 it with `--version` latest: the connector then runs the latest version  
 installed), then waits for the connector and its tasks to be RUNNING and  
-shows the version they run. Only one connector changes: the others, and  
-the worker, are not restarted. Sink offsets and source offsets are kept.
+shows the version they run. Only that connector changes: the others, and  
+the worker, are not restarted. Sink offsets and source offsets are kept.  
+Without `--connector`: every connector, one after the other.
 
 A version that is not installed on the worker ('playground connector  
 plugins' lists them) is installed from Confluent Hub next to the one of  
@@ -57,6 +58,10 @@ playground connector set-plugin-version --connector http-sink --version 1.7.12
 
 ```bash
 playground connector set-plugin-version --connector http-sink --version latest
+```
+
+```bash
+playground connector set-plugin-version --version 1.7.12
 ```
 
 

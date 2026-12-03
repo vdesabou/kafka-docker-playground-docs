@@ -34,6 +34,9 @@
 
 ##### 🐛 Bugs
 
+- 🐛🦭 a broker restarted in a loop by podman is not reported: "no broker is running: broker is restarting" never printed [#10804](https://github.com/vdesabou/kafka-docker-playground/issues/10804)
+- 🐛☸️ CFK Kerberos: reverse lookups answer `<name>`.confluent.svc.cluster.local (Oracle, Elasticsearch), the Samba AD examples cannot run [#10798](https://github.com/vdesabou/kafka-docker-playground/issues/10798)
+- 🐛🧂 playground broker scram list: mechanisms printed in the broker's order, not stable (academy-security.sh fails) [#10792](https://github.com/vdesabou/kafka-docker-playground/issues/10792)
 - 🐛🔐 Elasticsearch Kerberos example fails on podman: the connector asks for HTTP/elasticsearch (reverse DNS short name), not in the KDC [#10783](https://github.com/vdesabou/kafka-docker-playground/issues/10783)
 - 🐛☸️ CFK: compose hostnames with a domain do not resolve, tcp+udp ports clash, entrypoint / command items are split on ';' [#10781](https://github.com/vdesabou/kafka-docker-playground/issues/10781)
 - 🐛☸️ CFK drops the named volumes of the compose override: the Kerberos examples cannot share keytabs and ticket caches between pods [#10770](https://github.com/vdesabou/kafka-docker-playground/issues/10770)

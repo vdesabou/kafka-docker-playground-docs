@@ -18,6 +18,11 @@ playground topic tag show [OPTIONS]
 |-----------------|-------------
 | Required:       | ✓ Yes
 
+#### `--field FIELD`
+
+🧬 Field of the latest value schema of the topic (subject  
+`<topic>`-value), instead of the topic itself
+
 #### `--verbose, -v`
 
 🐞 Show command being ran.
@@ -26,6 +31,10 @@ playground topic tag show [OPTIONS]
 
 ```bash
 playground topic tag show --topic pageviews
+```
+
+```bash
+playground topic tag show --topic pageviews --field userid
 ```
 
 

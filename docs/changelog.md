@@ -3,6 +3,8 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🌊 Add Kafka Streams rebalance protocol (KIP-1071) example, playground streams group and group-config [#10831](https://github.com/vdesabou/kafka-docker-playground/issues/10831)
+- 🧠💱 playground broker transactions force-terminate (KIP-939), and why a two-phase commit example is not possible yet [#10830](https://github.com/vdesabou/kafka-docker-playground/issues/10830)
 - 👾🔏 Add HTTP V2 Sink Fully Managed Connector CSFLE and CSPE example [#10827](https://github.com/vdesabou/kafka-docker-playground/issues/10827)
 - 👾🔐 Add HTTP Sink connector CSFLE and CSPE examples [#10822](https://github.com/vdesabou/kafka-docker-playground/issues/10822)
 - 👾🔀 Add Confluent Cloud client switchover example (Confluent Cloud Gateway) [#10796](https://github.com/vdesabou/kafka-docker-playground/issues/10796)
@@ -36,6 +38,8 @@
 
 ##### 🐛 Bugs
 
+- 🐛🧂 sasl-scram (KRaft): create the SCRAM users when the storage is formatted, not after the startup [#10833](https://github.com/vdesabou/kafka-docker-playground/issues/10833)
+- 🐛🚨 Control Center alerts can't fire in the environments: CONFIG\_PATH of the Prometheus and Alertmanager images [#10832](https://github.com/vdesabou/kafka-docker-playground/issues/10832)
 - 🐛🛑 playground stop removes the containers of another checkout (same compose project plaintext) [#10825](https://github.com/vdesabou/kafka-docker-playground/issues/10825)
 - 🐛☸️ Azurite examples of Azure Blob Storage fail on CFK: azurite does not start and playground storage cannot reach it [#10820](https://github.com/vdesabou/kafka-docker-playground/issues/10820)
 - 🐛🦭 a broker restarted in a loop by podman is not reported: "no broker is running: broker is restarting" never printed [#10804](https://github.com/vdesabou/kafka-docker-playground/issues/10804)

@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔏 Add HTTP V2 Sink Fully Managed Connector CSFLE and CSPE example [#10827](https://github.com/vdesabou/kafka-docker-playground/issues/10827)
 - 👾🔐 Add HTTP Sink connector CSFLE and CSPE examples [#10822](https://github.com/vdesabou/kafka-docker-playground/issues/10822)
 - 👾🔀 Add Confluent Cloud client switchover example (Confluent Cloud Gateway) [#10796](https://github.com/vdesabou/kafka-docker-playground/issues/10796)
 - 👾🏷️ Add Confluent Cloud Stream Catalog example (schema field tags, business metadata) [#10795](https://github.com/vdesabou/kafka-docker-playground/issues/10795)
@@ -35,6 +36,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🛑 playground stop removes the containers of another checkout (same compose project plaintext) [#10825](https://github.com/vdesabou/kafka-docker-playground/issues/10825)
 - 🐛☸️ Azurite examples of Azure Blob Storage fail on CFK: azurite does not start and playground storage cannot reach it [#10820](https://github.com/vdesabou/kafka-docker-playground/issues/10820)
 - 🐛🦭 a broker restarted in a loop by podman is not reported: "no broker is running: broker is restarting" never printed [#10804](https://github.com/vdesabou/kafka-docker-playground/issues/10804)
 - 🐛☸️ CFK Kerberos: reverse lookups answer `<name>`.confluent.svc.cluster.local (Oracle, Elasticsearch), the Samba AD examples cannot run [#10798](https://github.com/vdesabou/kafka-docker-playground/issues/10798)

@@ -8,10 +8,10 @@ The examples are grouped by area, the same way as [🗺️ Start from your area]
 
 | Area | Examples in this page |
 | --- | --- |
-| [🔗 Connect](/area-connect.md) | self-managed connectors, fully managed connectors, custom connectors and SMTs, the dead letter queue, Connect logs and monitoring, MQTT Proxy |
+| [🔗 Connect](/area-connect.md) | self-managed connectors, fully managed connectors, custom connectors and SMTs, the dead letter queue, Connect logs and monitoring |
 | [🖥️ Brokers, clients and observability](/area-core-observability.md) | brokers, transactions, partition reassignment, Tiered Storage, Cluster Linking, Replicator, MirrorMaker 2, Control Center, logs and monitoring, Java clients |
-| [🌊 Streams, schemas and non-Java clients](/area-streams-schema-registry.md) | Schema Registry and schema formats, data governance, Tableflow, ksqlDB, Flink, Kafka Streams, .NET / JavaScript / Python / Go / Rust / C clients, REST Proxy |
-| [🛡️ Platform, security and Cloud infra](/area-platform-security.md) | secured environments (SASL, SSL, Kerberos, LDAP, RBAC, OAuth), CFK and cp-ansible (with day-2 operations), audit logs, security plugins, secrets, Confluent Cloud networking |
+| [🌊 Streams, schemas and non-Java clients](/area-streams-schema-registry.md) | Schema Registry and schema formats, ksqlDB, Flink, Kafka Streams, .NET / JavaScript / Python / Go / Rust / C clients, REST Proxy |
+| [🛡️ Platform, security and Cloud infra](/area-platform-security.md) | secured environments (SASL, SSL, Kerberos, LDAP, RBAC, OAuth), CFK, audit logs, security plugins, secrets, Confluent Cloud networking |
 
 Looking for Confluent Cloud or commercial features across all areas? See [☁️ Confluent Cloud](/content?id=☁%EF%B8%8F-confluent-cloud) and [💸 Confluent Commercial](/content?id=💸-confluent-commercial) at the end of the page.
 
@@ -94,7 +94,7 @@ Onprem (self-managed) connector examples support both Docker Compose and CFK (Co
 * <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/hdfs_2.svg" width="15"> [HDFS 3 Source](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-hdfs3-source) :connect/connect-hdfs3-source:
 * <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/hdfs_2.svg" width="15"> [HDFS 2 Sink](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-hdfs2-sink) :connect/connect-hdfs2-sink:
 * <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/hdfs_2.svg" width="15"> [HDFS 3 Sink](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-hdfs3-sink) :connect/connect-hdfs3-sink:
-* <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [HTTP Sink](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-http-sink) (also with 🔏 [CSFLE and CSPE](/content?id=🔏-data-governance) client-side encryption) :connect/connect-http-sink:
+* <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [HTTP Sink](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-http-sink) :connect/connect-http-sink:
 * <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/ibm_mq.png" width="15"> [IBM MQ Sink](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-ibm-mq-sink) (also with 🔑 SSL and mTLS) :connect/connect-ibm-mq-sink:
 * <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/ibm_mq.png" width="15"> [IBM MQ Source](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-ibm-mq-source) (also with 🔑 SSL and mTLS) :connect/connect-ibm-mq-source:
 * <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/ibm_mq.png" width="15"> [IBM MQ Sink (IBM's own version)](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-ibm-messaging-mq-sink) :connect/connect-ibm-messaging-mq-sink:
@@ -210,7 +210,6 @@ Onprem (self-managed) connector examples support both Docker Compose and CFK (Co
 - 👽 [KIP-1054: Support external schemas in JSONConverter](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-external-schemas-in-json-converter)  ![not tested](https://img.shields.io/badge/CI-not%20tested!-violet)
 - 👊 [Integrate syslogs to detect SSH failure connections](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/syslog-logstash-ksqldb) using Syslog source connector, LogStash and ksqlDB :other/syslog-logstash-ksqldb:
 - 🧬 [Confluent Cloud example of connector getting data from Audit Log cluster](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/audit-log-connector/) :ccloud/audit-log-connector:
-- 💬 [MQTT Proxy](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/mqtt-proxy) ![not tested](https://img.shields.io/badge/CI-not%20tested!-violet)
 
 ### 🤖 Fully-Managed Connectors
 
@@ -267,7 +266,7 @@ Onprem (self-managed) connector examples support both Docker Compose and CFK (Co
   - <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/gcs.png" width="15"> [Google Cloud Storage Source](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-gcp-gcs-source) :ccloud/fm-gcp-gcs-source:
   - <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/gcp_pubsub.png" width="15"> [Google Cloud Pub/Sub Source](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-gcp-pubsub-source) :ccloud/fm-gcp-pubsub-source:
   - <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [HTTP Sink](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-http-sink) :ccloud/fm-http-sink:
-  - <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [HTTP V2 Sink](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-http-v2-sink) (with [CSFLE and CSPE](/content?id=🔏-data-governance)) :ccloud/fm-http-v2-sink:
+  - <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [HTTP V2 Sink](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-http-v2-sink) :ccloud/fm-http-v2-sink:
   - <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [HTTP Source](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-http-source) :ccloud/fm-http-source:
   - <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [HTTP V2 Source](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-http-v2-source) :ccloud/fm-http-v2-source:
   - <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/ibm_mq.png" width="15"> [IBM MQ Source](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-ibm-mq-source) (also with 🔑 SSL) :ccloud/fm-ibm-mq-source:
@@ -360,8 +359,10 @@ Test Self-Managed connector mugration to Fully Managed using [playground connect
 ### 🩺 Brokers
 
 - 🔔 [Control Center alerts](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/control-center-alerts): a Prometheus alerting rule on the under replicated partitions, the alert active in the Alertmanager of Control Center when a broker stops, then resolved (`playground control-center alerts --wait-for active|resolved`), with Control Center, Prometheus and Alertmanager wired like cp-all-in-one (`CONFIG_PATH`) :other/control-center-alerts:
-- 🩺 [Broker health, failures, rolling restart and transactions](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/broker-health-and-transactions) with `playground broker health`, `stop`, `start`, `rolling-restart`, `metrics` and `transactions` (`abort` by start offset, `force-terminate` by transactional id, KIP-939), on 3 brokers :other/broker-health-and-transactions:
+- 🩺 [Broker health, failures, rolling restart and transactions](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/broker-health-and-transactions) with `playground broker health`, `stop`, `start`, `rolling-restart`, `metrics` and `transactions`, on 3 brokers :other/broker-health-and-transactions:
 - 🏋️ [Resource faults: a connect worker OOM killed, a broker with a full log dir](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/resource-faults) with `playground debug resources` (cpu and memory limits on the fly, `--fill-disk`) :other/resource-faults:
+- 🅰️ [cp-ansible day-2 operations](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/cp-ansible-day2): a rolling upgrade (and the `parallel` mistake), PLAINTEXT to SASL_SSL without downtime (and the forgotten client), 1 to 3 brokers, static to dynamic KRaft quorum then controllers added, SASL_SSL to RBAC with LDAP, on a cluster deployed by cp-ansible with a producer and a sink connector running through each change :other/cp-ansible-day2:
+- ☸️ [CFK day-2 operations](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/cfk-day2): a rolling upgrade of Confluent Platform (and the configOverrides merge patch mistake), a CFK operator upgrade without blocking reconciliation then with the documented procedure, ZooKeeper to KRaft with the `KRaftMigrationJob` (and the locked CRs), PLAINTEXT to SASL_SSL (the three silent mistakes), 1 to 3 brokers then a refused shrink, on a cluster deployed by Confluent for Kubernetes with a producer and a sink connector running through each change :other/cfk-day2:
 - 🚚 [ZooKeeper to KRaft migration](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/zookeeper-to-kraft-migration): a self-managed CP 7.9 cluster migrated phase by phase (cluster id, controller in migration mode, brokers in migration mode, dual-write, brokers then controller in KRaft mode, ZooKeeper stopped), and no record lost :other/zookeeper-to-kraft-migration:
 - ⚖️ [Self-Balancing Clusters](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/self-balancing-clusters): `playground broker remove` drains a broker (Self-Balancing moves its replicas, then shuts it down), and the broker that comes back empty is filled again (trigger `EMPTY_BROKER`), `playground broker balancer status`, on 3 brokers :other/self-balancing-clusters:
 - ⚖️ [Auto Data Balancer](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/auto-data-balancer): `confluent-rebalancer execute`, `status` and `finish` move a topic onto a broker added to the cluster, under a replication throttle, on 3 brokers :other/auto-data-balancer:
@@ -375,6 +376,7 @@ Test Self-Managed connector mugration to Fully Managed using [playground connect
 - 👻 Testing [KIP-108](https://cwiki.apache.org/confluence/display/KAFKA/KIP-108%3A+Create+Topic+Policy) [Create Topic Policy](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/create-topic-policy) :other/create-topic-policy:
 - 💾 [Tiered storage with AWS S3](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/tiered-storage-with-aws) :other/tiered-storage-with-aws:
 - 💾 [Tiered storage with MinIO](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/tiered-storage-with-minio): segments uploaded to an S3 compatible bucket (`playground storage wait-for-objects`), deleted from the broker disk after `confluent.tier.local.hotset.ms`, and read back from the bucket by a consumer, without a cloud account :other/tiered-storage-with-minio:
+- 💬 [MQTT Proxy](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/mqtt-proxy) ![not tested](https://img.shields.io/badge/CI-not%20tested!-violet)
 
 ### 🌍 Multi-Data-Center deployments
 
@@ -421,35 +423,11 @@ Monitoring: 📊 `--enable-jmx-grafana` works with the `mdc-plaintext` examples 
 
 📖 Questions, commands and deep dives of this area: [🌊 Streams, schemas and non-Java clients](/area-streams-schema-registry.md).
 
-### 🔏 Data governance
-
-Data contracts, client-side encryption (CSFLE and CSPE), the Stream Catalog and Tableflow. The data governance examples: `playground find-example --category governance`.
-
-#### 🔐 Client-side encryption: CSFLE and CSPE
-
-Client-side field level encryption (CSFLE) encrypts the fields of a schema tagged `PII` (an `ENCRYPT` domain rule), client-side payload encryption (CSPE) the whole serialized record (an `ENCRYPT_PAYLOAD` encoding rule). The data encryption keys are in the DEK Registry of Schema Registry, the key encryption key (KEK) in a KMS. The self-managed examples use the `local-kms` type, so they run without cloud credentials (a Confluent Enterprise license with the CSFLE Add-On in `CSFLE_LICENSE`). A fully managed connector needs a KEK shared with Confluent in a cloud KMS, and the Stream Governance Advanced package.
-
-| What | Producer / consumer | Connector | Fully managed connector |
-| --- | --- | --- | --- |
-| 🔐 CSFLE (field level) | [csfle-local-kms.sh](https://github.com/vdesabou/kafka-docker-playground/blob/master/schema-registry/data-contracts/csfle-local-kms.sh): a consumer with the KMS secret sees the field in clear, without it the field stays encrypted | <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [http_csfle.sh](https://github.com/vdesabou/kafka-docker-playground/blob/master/connect/connect-http-sink/http_csfle.sh): HTTP Sink with `csfle.enabled` and `value.converter.rule.executors._default_.param.secret` posts the field decrypted, without the secret encrypted (`onFailure` `ERROR,NONE`) | <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [fully-managed-http-v2-sink-csfle-cspe.sh](https://github.com/vdesabou/kafka-docker-playground/blob/master/ccloud/fm-http-v2-sink/fully-managed-http-v2-sink-csfle-cspe.sh): HTTP Sink V2 with `csfle.enabled` and `sr.service.account.id` posts the field decrypted, with a shared KEK in AWS KMS (created once and reused) |
-| 📦 CSPE (payload) | | <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [http_cspe.sh](https://github.com/vdesabou/kafka-docker-playground/blob/master/connect/connect-http-sink/http_cspe.sh): HTTP Sink decrypts the whole payload, a consumer without the secret cannot deserialize it | <img src="https://github.com/vdesabou/kafka-docker-playground/raw/master/images/icons/http.png" width="15"> [fully-managed-http-v2-sink-csfle-cspe.sh](https://github.com/vdesabou/kafka-docker-playground/blob/master/ccloud/fm-http-v2-sink/fully-managed-http-v2-sink-csfle-cspe.sh): the same connector decrypts the whole payload |
-
-- 🔐 [Client-side encryption with the HTTP Sink connector](https://github.com/vdesabou/kafka-docker-playground/tree/master/connect/connect-http-sink#client-side-encryption-csfle-and-cspe-http_csflesh-http_cspesh): CSFLE and CSPE, and why the connector without the KMS secret must run first on a shared worker :connect/connect-http-sink:
-- 🔐 [Client-side encryption with the fully managed HTTP V2 Sink connector](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/fm-http-v2-sink#client-side-encryption-csfle-and-cspe-fully-managed-http-v2-sink-csfle-cspesh): CSFLE and CSPE with a KEK shared with Confluent in AWS KMS, (the fully managed HTTP Sink v1 does not support client-side encryption) :ccloud/fm-http-v2-sink:
-
-#### 🏷️ Data contracts, catalog and validation
-
-- 📜 [How to use Data Contracts](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/data-contracts): domain rules (CEL conditions and transforms), metadata, migration rules (`UPGRADE` / `DOWNGRADE` across `application.major.version` compatibility groups) and CSFLE with a local KMS :schema-registry/data-contracts:
-- 🏷️ [Stream Catalog on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/stream-catalog): tags on a topic and on a schema field, business metadata values, search by tag and by attribute value with `playground topic tag` and `playground topic business-metadata` :ccloud/stream-catalog:
-- 🛂 [Schema Validation on Confluent Server](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/broker-schema-validation): the broker refuses records without a valid schema id (`confluent.value.schema.validation`) :other/broker-schema-validation:
-
-#### 🧊 Tableflow
-
-- [Tableflow on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/tableflow): a topic materialized as an Iceberg table in Confluent Managed Storage, read through the Iceberg REST Catalog and with a Flink snapshot query :ccloud/tableflow:
-
 ### 🔰 Schema Registry
 
 - [Explicit Topic-Subject Associations](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/explicit-topic-subject-associations): native (STRONG) and shared (WEAK) schemas linked to topics with `confluent.value.association` (CP 8.4+) :schema-registry/explicit-topic-subject-associations:
+- [How to use Data Contracts](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/data-contracts): CEL rules, metadata, migration rules (`UPGRADE` / `DOWNGRADE` across `application.major.version` compatibility groups) and client-side field level encryption with a local KMS :schema-registry/data-contracts:
+- [Stream Catalog on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/stream-catalog): tags on a topic and on a schema field, business metadata values, search by tag and by attribute value with `playground topic tag` and `playground topic business-metadata` :ccloud/stream-catalog:
 - [kafka-avro-console-producer recipes](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/kafka-avro-console-producer): an optional field (Avro union), a String key with an Avro value :schema-registry/kafka-avro-console-producer:
 - [Multiple Event Types in the Same Topic](https://github.com/vdesabou/kafka-docker-playground/tree/master/schema-registry/multiple-event-types-in-topic) ![not tested](https://img.shields.io/badge/CI-not%20tested!-violet)
 - 🕹 [AVRO examples](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/schema-format-avro) including a JAVA producer :other/schema-format-avro:
@@ -499,10 +477,7 @@ All the examples below run their statements with `playground ksqldb sql`, and wa
 - [Flink SQL with Kafka](https://github.com/vdesabou/kafka-docker-playground/tree/master/flink/flink-sql-kafka): streaming and batch Flink SQL on Kafka topics with `playground flink sql|list-jobs|cancel` :flink/flink-sql-kafka:
 - [Flink SQL on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/flink-sql-kafka): a compute pool and Flink SQL statements on Confluent Cloud topics with `playground flink sql|list-jobs|cancel --environment ccloud` :ccloud/flink-sql-kafka:
 - [Stream Sharing on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/stream-sharing): share a topic and its schema subject by email with `confluent stream-share provider invite create`, describe, list, resend and revoke the share :ccloud/stream-sharing:
-
-### 🌊 Kafka Streams
-
-- 🌊 [other/kafka-streams](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/kafka-streams), one stateful application (3 instances, the customer's `StreamsConfig` in a properties file, the customer's version with `--client-version`) and 6 scenarios: count (rebalance, warm-up tasks, restore), windowed (grace period, suppress, out-of-order and late records), join (stream-table and foreign-key joins, co-partitioning), eos (exactly_once_v2, zombie fencing, read_committed), serde-errors (Avro poison pill, deserialization and production exception handlers, schema evolution) and rebalance-protocol (KIP-1071 streams rebalance protocol: the broker assigns the tasks, standby replicas as a group config, `playground streams group`) :other/kafka-streams:
+- [Tableflow on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/tableflow): a topic materialized as an Iceberg table in Confluent Managed Storage, read through the Iceberg REST Catalog and with a Flink snapshot query :ccloud/tableflow:
 
 ### 🧑‍💻 Clients
 
@@ -518,6 +493,8 @@ A producer and a consumer for each [Confluent client](https://docs.confluent.io/
 | 🦀 Rust | [`confluent-kafka`](https://crates.io/crates/confluent-kafka) (native, no librdkafka) ([docs](https://docs.confluent.io/kafka-clients/rust/current/overview.html)) | [other/client-rust](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/client-rust) :other/client-rust: | [ccloud/client-rust](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/client-rust) :ccloud/client-rust: | ❌ |
 | 🐚 KafkaJS (third-party) | [`kafkajs`](https://www.npmjs.com/package/kafkajs), no release since 2.2.4 ([docs](https://kafka.js.org/)) | [other/client-kafkajs](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/client-kafkajs) :other/client-kafkajs: | [ccloud/client-kafkajs](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/client-kafkajs) :ccloud/client-kafkajs: | ✅ (`@kafkajs/confluent-schema-registry`) |
 | ☕ Java | [`kafka-clients`](https://central.sonatype.com/artifact/org.apache.kafka/kafka-clients) + `kafka-avro-serializer` ([docs](https://docs.confluent.io/kafka-clients/java/current/overview.html)) | [other/client-java](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/client-java) :other/client-java: | [ccloud/client-java](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/client-java) :ccloud/client-java: | ✅ |
+
+🌊 Kafka Streams: [other/kafka-streams](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/kafka-streams), one stateful application (3 instances, the customer's `StreamsConfig` in a properties file, the customer's version with `--client-version`) and 5 scenarios: count (rebalance, warm-up tasks, restore), windowed (grace period, suppress, out-of-order and late records), join (stream-table and foreign-key joins, co-partitioning), eos (exactly_once_v2, zombie fencing, read_committed) and serde-errors (Avro poison pill, deserialization and production exception handlers, schema evolution) :other/kafka-streams:
 
 📦 Run the customer's client version with `playground run -f <example> --client-version <version>`, or `CLIENT_VERSION=<version>` (the client examples: see their README; Java and Kafka Streams: the Apache Kafka version, for example 3.7.1). 🔍 All client examples, JMS and console tools included: `playground find-example --category client`.
 
@@ -551,13 +528,11 @@ Using Confluent for Kubernetes (CFK) on k3d
 
 - [CFK](https://github.com/vdesabou/kafka-docker-playground/tree/master/environment/cfk): no security
 - [CFK with RBAC](https://github.com/vdesabou/kafka-docker-playground/tree/master/environment/cfk-rbac): RBAC with no SSL encryption, SASL/PLAIN authentication against LDAP, configured with CFK resources (`ConfluentRolebinding`, `KafkaRestClass`)
-- ☸️ [CFK day-2 operations](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/cfk-day2): a rolling upgrade of Confluent Platform (and the configOverrides merge patch mistake), a CFK operator upgrade without blocking reconciliation then with the documented procedure, ZooKeeper to KRaft with the `KRaftMigrationJob` (and the locked CRs), PLAINTEXT to SASL_SSL (the three silent mistakes), 1 to 3 brokers then a refused shrink, on a cluster deployed by Confluent for Kubernetes with a producer and a sink connector running through each change :other/cfk-day2:
 
 Using cp-ansible (Ansible playbooks)
 
 - [cp-ansible](https://github.com/vdesabou/kafka-docker-playground/tree/master/environment/ansible): no security, Confluent Platform installed by the `confluent.platform.all` playbook in systemd containers, at the customer's cp-ansible and ansible-core versions (`playground start-environment --environment ansible`, or any connector example with `--environment ansible`)
 - [cp-ansible with SASL_SSL](https://github.com/vdesabou/kafka-docker-playground/tree/master/environment/ansible-sasl-ssl): SSL encryption, SASL/PLAIN authentication, https REST APIs, certificates generated by cp-ansible (`--environment ansible-sasl-ssl`)
-- 🅰️ [cp-ansible day-2 operations](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/cp-ansible-day2): a rolling upgrade (and the `parallel` mistake), PLAINTEXT to SASL_SSL without downtime (and the forgotten client), 1 to 3 brokers, static to dynamic KRaft quorum then controllers added, SASL_SSL to RBAC with LDAP, on a cluster deployed by cp-ansible with a producer and a sink connector running through each change :other/cp-ansible-day2:
 
 Using Multi-Data-Center setup with 🇺🇸 and 🇪🇺 clusters
 

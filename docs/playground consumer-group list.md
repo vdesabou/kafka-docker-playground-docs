@@ -16,7 +16,7 @@ playground consumer-group list [OPTIONS]
 
 #### `--type`
 
-🧬 Also display the type of each group: classic (classic rebalance protocol), consumer (KIP-848 consumer rebalance protocol) or streams (KIP-1071, Kafka Streams with group.protocol=streams, from kafka-streams-groups: kafka-consumer-groups does not list them)
+🧬 Also display the type of each group: classic (classic rebalance protocol) or consumer (KIP-848 consumer rebalance protocol)
 
 #### `--verbose, -v`
 

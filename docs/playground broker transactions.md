@@ -11,7 +11,6 @@ cfk.
 - **describe-producers**: producers of a topic, open transactions
 - **find-hanging**: transactions forgotten by their coordinator
 - **abort**: abort a hanging transaction
-- **force-terminate**: abort the ongoing transaction of a transactional id
 
 An open transaction holds the last stable offset (LSO) of its partitions:  
 read_committed consumers (sink connectors of a topic written by an  
@@ -32,7 +31,6 @@ playground broker transactions COMMAND
 - [describe](playground%20broker%20transactions%20describe) - 🔎 Describe a transactional id
 - [describe-producers](playground%20broker%20transactions%20describe-producers) - 🏭 Describe the active producers of a topic
 - [find-hanging](playground%20broker%20transactions%20find-hanging) - 🧟 Find hanging transactions
-- [force-terminate](playground%20broker%20transactions%20force-terminate) - 💣 Force abort the ongoing transaction of a transactional id
 - [list](playground%20broker%20transactions%20list) - 📋 List the transactional ids
 
 

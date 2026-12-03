@@ -224,6 +224,7 @@ window.KDP_CLI_PAGES = [
   "/playground%20connector%20restart",
   "/playground%20connector%20resume",
   "/playground%20connector%20select-config",
+  "/playground%20connector%20set-plugin-version",
   "/playground%20connector%20show-config-parameters",
   "/playground%20connector%20show-config",
   "/playground%20connector%20show-lag",

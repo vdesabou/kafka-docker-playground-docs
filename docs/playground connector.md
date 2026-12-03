@@ -117,6 +117,7 @@ playground connector COMMAND
 - [restart](playground%20connector%20restart) - ♻️ Restart connector
 - [resume](playground%20connector%20resume) - ⏯️ Resume connector
 - [select-config](playground%20connector%20select-config) - 🗜️ Easily select config from all possible configuration parameters of connector
+- [set-plugin-version](playground%20connector%20set-plugin-version) - 🔢 Run a connector on another version of its plugin installed on the worker (connector.plugin.version, KIP-891, CP 8.1+)
 - [show-config](playground%20connector%20show-config) - 🧰 Show current connector config that was applied
 - [show-config-parameters](playground%20connector%20show-config-parameters) - 🔩 Show all possible configuration parameters of connector
 - [show-lag](playground%20connector%20show-lag) - 🐢 Show lag of sink connector

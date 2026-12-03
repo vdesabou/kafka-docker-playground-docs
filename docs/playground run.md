@@ -20,6 +20,7 @@ Credentials the example needs are loaded from `playground secrets`.
 - `--connector-tag`: connector version from Confluent Hub
 - `--connector-zip`: connector from a local zip
 - `--connector-jar`: a single jar, dropped into the existing plugin
+- `--connector-extra-version`: other connector version(s) next to it (KIP-891)
 
 **🧰 Adding to the example**
 
@@ -262,6 +263,20 @@ use `<option+enter>` to use the value you typed manually
 🎓 Tip: use `<tab>` completion to trigger fzf completion  
 use playground config folder_zip_or_jar `<folder1>` `<folder2>`... (default is home folder and current folder is always included) to configure where to search the files  
 use `<option+enter>` to use the value you typed manually
+
+#### `--connector-extra-version VERSION`
+
+🔢 Other version(s) of the connector plugin, installed next to the version of the example (comma-separated, for example 1.7.12,1.7.13)
+
+CP 8.1+ (KIP-891): a connector picks a version with "connector.plugin.version": "1.7.12", and runs the latest version installed without it. Then `playground connector plugins` lists the versions installed, and `playground connector status` the version each connector and task runs.
+
+Then `playground connector set-plugin-version --connector <name> --version <version>` moves a connector to one of them (latest: back to the default).
+
+Each version goes in a version-`<version>` subfolder of the plugin folder (a separate plugin location, with its own class loader). A bare version is for the first Confluent Hub plugin of the example (the order of `CONNECT_PLUGIN_PATH`); owner/name:version for another one, for example 1.6.3,confluentinc/kafka-connect-http:1.7.12.
+
+Only a plugin that reports its version can be picked: datagen before 0.7.4 and the SMTs of confluentinc/connect-transforms report none ('null' or 'undefined' in `playground connector plugins --all`).
+
+🎓 Tip: set to " " in order to select the version dynamically
 
 #### `--enable-ksqldb`
 

@@ -34,6 +34,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛☸️ Azurite examples of Azure Blob Storage fail on CFK: azurite does not start and playground storage cannot reach it [#10820](https://github.com/vdesabou/kafka-docker-playground/issues/10820)
 - 🐛🦭 a broker restarted in a loop by podman is not reported: "no broker is running: broker is restarting" never printed [#10804](https://github.com/vdesabou/kafka-docker-playground/issues/10804)
 - 🐛☸️ CFK Kerberos: reverse lookups answer `<name>`.confluent.svc.cluster.local (Oracle, Elasticsearch), the Samba AD examples cannot run [#10798](https://github.com/vdesabou/kafka-docker-playground/issues/10798)
 - 🐛🧂 playground broker scram list: mechanisms printed in the broker's order, not stable (academy-security.sh fails) [#10792](https://github.com/vdesabou/kafka-docker-playground/issues/10792)

@@ -47,6 +47,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🖥️ TIBCO EMS examples marked as not working on ARM64: the tibbase image is built for the wrong platform [#10864](https://github.com/vdesabou/kafka-docker-playground/issues/10864)
 - 🐛☸️ http\_plugin\_versions.sh fails on CFK: the extra plugin version (KIP-891) is not installed in the connect pod [#10848](https://github.com/vdesabou/kafka-docker-playground/issues/10848)
 - 🐛🔒 other/fips fails on Linux: openssl s\_client cannot read client.key (Permission denied) [#10846](https://github.com/vdesabou/kafka-docker-playground/issues/10846)
 - 🐛🧂 sasl-scram (KRaft): create the SCRAM users when the storage is formatted, not after the startup [#10833](https://github.com/vdesabou/kafka-docker-playground/issues/10833)

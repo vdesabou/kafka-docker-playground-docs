@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔑 Add a JDBC Azure SQL Database source connector example with Microsoft Entra ID authentication [#10875](https://github.com/vdesabou/kafka-docker-playground/issues/10875)
 - 👾🔐 Add TLS and mTLS variants of the JDBC MariaDB source and sink connector examples [#10870](https://github.com/vdesabou/kafka-docker-playground/issues/10870)
 - 👾🔐 Add mTLS and password variant of the Redis Sink connector example [#10867](https://github.com/vdesabou/kafka-docker-playground/issues/10867)
 - 👾🔐 Add TLS and password authentication variant of the Cassandra Sink connector example [#10866](https://github.com/vdesabou/kafka-docker-playground/issues/10866)

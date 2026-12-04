@@ -3,6 +3,8 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔐 Add mTLS and password variant of the Redis Sink connector example [#10867](https://github.com/vdesabou/kafka-docker-playground/issues/10867)
+- 👾🔐 Add TLS and password authentication variant of the Cassandra Sink connector example [#10866](https://github.com/vdesabou/kafka-docker-playground/issues/10866)
 - 👾🔐 Add TLS variants of the TIBCO EMS and JMS TIBCO EMS connector examples [#10861](https://github.com/vdesabou/kafka-docker-playground/issues/10861)
 - 👾🔐 Add SMF over TLS variants of the Solace and JMS Solace connector examples [#10860](https://github.com/vdesabou/kafka-docker-playground/issues/10860)
 - 👾🪪 Add Connect REST API example with mTLS and basic auth, and basic auth support in the CLI [#10858](https://github.com/vdesabou/kafka-docker-playground/issues/10858)

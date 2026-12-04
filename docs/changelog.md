@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🪪 Add Connect REST API example with mTLS and basic auth, and basic auth support in the CLI [#10858](https://github.com/vdesabou/kafka-docker-playground/issues/10858)
 - 👾🪪 Add mTLS example with one certificate per connector (consumer.override.ssl.keystore) [#10855](https://github.com/vdesabou/kafka-docker-playground/issues/10855)
 - 👾🔐 Add HEC over HTTPS variant of the Splunk Sink connector example [#10854](https://github.com/vdesabou/kafka-docker-playground/issues/10854)
 - 👾🔐 Add TLS, mTLS and basic auth variants of the HTTP V2, Elasticsearch and Debezium MySQL/MariaDB connector examples [#10852](https://github.com/vdesabou/kafka-docker-playground/issues/10852)

@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔐 Add TLS variants of the TIBCO EMS and JMS TIBCO EMS connector examples [#10861](https://github.com/vdesabou/kafka-docker-playground/issues/10861)
 - 👾🔐 Add SMF over TLS variants of the Solace and JMS Solace connector examples [#10860](https://github.com/vdesabou/kafka-docker-playground/issues/10860)
 - 👾🪪 Add Connect REST API example with mTLS and basic auth, and basic auth support in the CLI [#10858](https://github.com/vdesabou/kafka-docker-playground/issues/10858)
 - 👾🪪 Add mTLS example with one certificate per connector (consumer.override.ssl.keystore) [#10855](https://github.com/vdesabou/kafka-docker-playground/issues/10855)

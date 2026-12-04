@@ -100,6 +100,8 @@ found, type, paste or drag the path of the file.
 
 🔌 Add Connector plugin to `CONNECT_PLUGIN_PATH`
 
+owner/name of a Confluent Hub plugin (for example confluentinc/connect-transforms), installed at its latest version: a version is refused here, pin it with `--connector-tag` of playground run (one version per plugin, in the order of `CONNECT_PLUGIN_PATH`)
+
 🎓 Tip: use `<tab>` completion to trigger fzf completion
 
 | Attributes      | &nbsp;

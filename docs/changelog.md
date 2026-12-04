@@ -50,6 +50,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🧹 Cloud resources are left running when an example fails without a terminal: the cleanup stops at 'Continue (y/n)?' [#10873](https://github.com/vdesabou/kafka-docker-playground/issues/10873)
 - 🐛🖥️ TIBCO EMS examples marked as not working on ARM64: the tibbase image is built for the wrong platform [#10864](https://github.com/vdesabou/kafka-docker-playground/issues/10864)
 - 🐛☸️ http\_plugin\_versions.sh fails on CFK: the extra plugin version (KIP-891) is not installed in the connect pod [#10848](https://github.com/vdesabou/kafka-docker-playground/issues/10848)
 - 🐛🔒 other/fips fails on Linux: openssl s\_client cannot read client.key (Permission denied) [#10846](https://github.com/vdesabou/kafka-docker-playground/issues/10846)

@@ -40,6 +40,8 @@
 
 ##### 🐛 Bugs
 
+- 🐛☸️ http\_plugin\_versions.sh fails on CFK: the extra plugin version (KIP-891) is not installed in the connect pod [#10848](https://github.com/vdesabou/kafka-docker-playground/issues/10848)
+- 🐛🔒 other/fips fails on Linux: openssl s\_client cannot read client.key (Permission denied) [#10846](https://github.com/vdesabou/kafka-docker-playground/issues/10846)
 - 🐛🧂 sasl-scram (KRaft): create the SCRAM users when the storage is formatted, not after the startup [#10833](https://github.com/vdesabou/kafka-docker-playground/issues/10833)
 - 🐛🚨 Control Center alerts can't fire in the environments: CONFIG\_PATH of the Prometheus and Alertmanager images [#10832](https://github.com/vdesabou/kafka-docker-playground/issues/10832)
 - 🐛🛑 playground stop removes the containers of another checkout (same compose project plaintext) [#10825](https://github.com/vdesabou/kafka-docker-playground/issues/10825)

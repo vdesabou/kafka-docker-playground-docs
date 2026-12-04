@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔐 Add TLS, mTLS and basic auth variants of the HTTP V2, Elasticsearch and Debezium MySQL/MariaDB connector examples [#10852](https://github.com/vdesabou/kafka-docker-playground/issues/10852)
 - 🧠📚 connector plugins: docs rewrite and --connector-plugin refuses a version [#10850](https://github.com/vdesabou/kafka-docker-playground/issues/10850)
 - 🧠🔢 playground run --connector-extra-version and playground connector set-plugin-version: several versions of a connector plugin on one worker (KIP-891) [#10842](https://github.com/vdesabou/kafka-docker-playground/issues/10842)
 - 👾🔢 Add several versions of a connector plugin on one worker (KIP-891) example, plugin version in playground connector status [#10840](https://github.com/vdesabou/kafka-docker-playground/issues/10840)

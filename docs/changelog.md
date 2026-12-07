@@ -3,6 +3,10 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔐 Add CSFLE example with a real KMS (HashiCorp Vault) [#10893](https://github.com/vdesabou/kafka-docker-playground/issues/10893)
+- 👾🔐 Add external config providers example (env, directory, HashiCorp Vault) [#10891](https://github.com/vdesabou/kafka-docker-playground/issues/10891)
+- 👾🔑 Add PEM keystores example for the Connect worker [#10889](https://github.com/vdesabou/kafka-docker-playground/issues/10889)
+- 🧠🔐 Add .hashicorp/vault-radar/ignore.yaml for example scripts that only hold secret-shaped references [#10888](https://github.com/vdesabou/kafka-docker-playground/issues/10888)
 - 👾🔑 Add a JDBC Azure SQL Database source connector example with Microsoft Entra ID authentication [#10875](https://github.com/vdesabou/kafka-docker-playground/issues/10875)
 - 👾🔐 Add TLS and mTLS variants of the JDBC MariaDB source and sink connector examples [#10870](https://github.com/vdesabou/kafka-docker-playground/issues/10870)
 - 👾🔐 Add mTLS and password variant of the Redis Sink connector example [#10867](https://github.com/vdesabou/kafka-docker-playground/issues/10867)

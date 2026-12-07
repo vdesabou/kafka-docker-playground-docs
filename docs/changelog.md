@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🔐 ccloud fm-aws examples: authenticate with a Confluent Cloud provider integration (no static AWS keys in the connector) [#10921](https://github.com/vdesabou/kafka-docker-playground/issues/10921)
 - 🧠🔐 ci: skip the Dynamics 365 CRM source example (client secret only, no static secrets in CI) [#10917](https://github.com/vdesabou/kafka-docker-playground/issues/10917)
 - 🧠🔐 aws: run the assume-role examples with short-lived credentials (no second account key) [#10915](https://github.com/vdesabou/kafka-docker-playground/issues/10915)
 - 🧠🔐 ci: skip the GCP examples that need a service account key (no static keys in CI) [#10913](https://github.com/vdesabou/kafka-docker-playground/issues/10913)

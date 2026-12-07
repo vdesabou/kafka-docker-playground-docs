@@ -4,6 +4,7 @@
 ##### 🌟 Enhancements
 
 - 👾🔐 Add CSFLE example with a real KMS (HashiCorp Vault) [#10893](https://github.com/vdesabou/kafka-docker-playground/issues/10893)
+- 👾🔓 Add Connect worker OAuth to Kafka + Schema Registry (no RBAC) example [#10892](https://github.com/vdesabou/kafka-docker-playground/issues/10892)
 - 👾🔐 Add external config providers example (env, directory, HashiCorp Vault) [#10891](https://github.com/vdesabou/kafka-docker-playground/issues/10891)
 - 👾⏳ Add certificate expiry and rotation example [#10890](https://github.com/vdesabou/kafka-docker-playground/issues/10890)
 - 👾🔑 Add PEM keystores example for the Connect worker [#10889](https://github.com/vdesabou/kafka-docker-playground/issues/10889)

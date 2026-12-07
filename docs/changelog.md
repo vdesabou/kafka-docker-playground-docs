@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🔐 azure: CI logs in with GitHub OIDC (no client secret) [#10907](https://github.com/vdesabou/kafka-docker-playground/issues/10907)
 - 🧠🔐 account azure: use your own az login when no service principal is stored [#10905](https://github.com/vdesabou/kafka-docker-playground/issues/10905)
 - 👾🔐 Add CSFLE example with a real KMS (HashiCorp Vault) [#10893](https://github.com/vdesabou/kafka-docker-playground/issues/10893)
 - 👾🔓 Add Connect worker OAuth to Kafka + Schema Registry (no RBAC) example [#10892](https://github.com/vdesabou/kafka-docker-playground/issues/10892)

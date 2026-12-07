@@ -5,6 +5,7 @@
 
 - 👾🔐 Add CSFLE example with a real KMS (HashiCorp Vault) [#10893](https://github.com/vdesabou/kafka-docker-playground/issues/10893)
 - 👾🔐 Add external config providers example (env, directory, HashiCorp Vault) [#10891](https://github.com/vdesabou/kafka-docker-playground/issues/10891)
+- 👾⏳ Add certificate expiry and rotation example [#10890](https://github.com/vdesabou/kafka-docker-playground/issues/10890)
 - 👾🔑 Add PEM keystores example for the Connect worker [#10889](https://github.com/vdesabou/kafka-docker-playground/issues/10889)
 - 🧠🔐 Add .hashicorp/vault-radar/ignore.yaml for example scripts that only hold secret-shaped references [#10888](https://github.com/vdesabou/kafka-docker-playground/issues/10888)
 - 👾🔑 Add a JDBC Azure SQL Database source connector example with Microsoft Entra ID authentication [#10875](https://github.com/vdesabou/kafka-docker-playground/issues/10875)

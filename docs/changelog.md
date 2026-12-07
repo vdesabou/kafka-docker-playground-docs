@@ -62,6 +62,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🔐 aws: the session token of a named profile in \~/.aws/credentials is ignored (InvalidClientTokenId) [#10919](https://github.com/vdesabou/kafka-docker-playground/issues/10919)
 - 🐛☸️ TLS variants of the Cassandra, Redis, Splunk and Debezium MySQL examples fail on CFK [#10895](https://github.com/vdesabou/kafka-docker-playground/issues/10895)
 - 🐛🧹 Cloud resources are left running when an example fails without a terminal: the cleanup stops at 'Continue (y/n)?' [#10873](https://github.com/vdesabou/kafka-docker-playground/issues/10873)
 - 🐛🖥️ TIBCO EMS examples marked as not working on ARM64: the tibbase image is built for the wrong platform [#10864](https://github.com/vdesabou/kafka-docker-playground/issues/10864)

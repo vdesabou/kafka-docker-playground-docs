@@ -9,6 +9,7 @@
 - 👾⏳ Add certificate expiry and rotation example [#10890](https://github.com/vdesabou/kafka-docker-playground/issues/10890)
 - 👾🔑 Add PEM keystores example for the Connect worker [#10889](https://github.com/vdesabou/kafka-docker-playground/issues/10889)
 - 🧠🔐 Add .hashicorp/vault-radar/ignore.yaml for example scripts that only hold secret-shaped references [#10888](https://github.com/vdesabou/kafka-docker-playground/issues/10888)
+- 👾🔑 Add TLS examples for RabbitMQ (mTLS with EXTERNAL), ActiveMQ and JMS ActiveMQ [#10877](https://github.com/vdesabou/kafka-docker-playground/issues/10877)
 - 👾🔑 Add a JDBC Azure SQL Database source connector example with Microsoft Entra ID authentication [#10875](https://github.com/vdesabou/kafka-docker-playground/issues/10875)
 - 👾🔐 Add TLS and mTLS variants of the JDBC MariaDB source and sink connector examples [#10870](https://github.com/vdesabou/kafka-docker-playground/issues/10870)
 - 👾🔐 Add mTLS and password variant of the Redis Sink connector example [#10867](https://github.com/vdesabou/kafka-docker-playground/issues/10867)
@@ -57,6 +58,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛☸️ TLS variants of the Cassandra, Redis, Splunk and Debezium MySQL examples fail on CFK [#10895](https://github.com/vdesabou/kafka-docker-playground/issues/10895)
 - 🐛🧹 Cloud resources are left running when an example fails without a terminal: the cleanup stops at 'Continue (y/n)?' [#10873](https://github.com/vdesabou/kafka-docker-playground/issues/10873)
 - 🐛🖥️ TIBCO EMS examples marked as not working on ARM64: the tibbase image is built for the wrong platform [#10864](https://github.com/vdesabou/kafka-docker-playground/issues/10864)
 - 🐛☸️ http\_plugin\_versions.sh fails on CFK: the extra plugin version (KIP-891) is not installed in the connect pod [#10848](https://github.com/vdesabou/kafka-docker-playground/issues/10848)

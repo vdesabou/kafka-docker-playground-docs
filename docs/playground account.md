@@ -33,7 +33,7 @@ playground account COMMAND
   - [check](playground%20account%20aws%20check) - 🩺 Check the AWS credentials of the AWS examples
   - [setup](playground%20account%20aws%20setup) - 🛠️ Validate and store the AWS credentials of the AWS examples
 - [azure](playground%20account%20azure) - ☁️ Set up an Azure subscription for the Azure examples, and check it
-  - [check](playground%20account%20azure%20check) - 🩺 Check that the stored Azure service principal works for the Azure examples
+  - [check](playground%20account%20azure%20check) - 🩺 Check that the login of the Azure examples works
   - [setup](playground%20account%20azure%20setup) - 🛠️ Configure an Azure subscription for the Azure examples
 - [ccloud](playground%20account%20ccloud) - 🌤️ Set up your own Confluent Cloud clusters for the fully managed examples, and check them
   - [check](playground%20account%20ccloud%20check) - 🩺 Check the environment, clusters and API keys of the fully managed examples

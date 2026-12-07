@@ -1,18 +1,20 @@
 # playground account azure check
 
-🩺 Check that the stored Azure service principal works for the Azure examples
+🩺 Check that the login of the Azure examples works
 
 Logs in with `AZ_CLIENT_ID`, `AZ_CLIENT_SECRET` and `AZ_TENANT_ID` exactly like  
-the examples do (client credentials), explains a rejection, then checks  
-the subscription `AZURE_SUBSCRIPTION_NAME`, the roles of the service  
-principal on it, the resource providers the examples use, the extra  
+the examples do (client credentials) when they are stored, else gets a  
+token from your own az login, which the examples then reuse. Explains a  
+rejection, then checks the subscription `AZURE_SUBSCRIPTION_NAME`, the roles  
+of that login on it, the resource providers the examples use, the extra  
 service principals of the CI (AZURE_LOGS_\*, AZURE_DATALAKE_\*,  
 AZURE_COGNITIVE_\*) when they are set, and the resource groups your  
 examples left behind.
 
-Read-only, needs neither az nor Docker, takes a few seconds.
+Read-only, takes a few seconds. Needs az only without a service  
+principal, never Docker.
 
-Exits with 1 when the service principal can't log in.
+Exits with 1 when the login can't get a token.
 
 ## Usage
 

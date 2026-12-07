@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🔐 ci: skip the Dynamics 365 CRM source example (client secret only, no static secrets in CI) [#10917](https://github.com/vdesabou/kafka-docker-playground/issues/10917)
 - 🧠🔐 ci: skip the GCP examples that need a service account key (no static keys in CI) [#10913](https://github.com/vdesabou/kafka-docker-playground/issues/10913)
 - 🧠🔐 azure: CI logs in with GitHub OIDC (no client secret) [#10907](https://github.com/vdesabou/kafka-docker-playground/issues/10907)
 - 🧠🔐 account azure: use your own az login when no service principal is stored [#10905](https://github.com/vdesabou/kafka-docker-playground/issues/10905)

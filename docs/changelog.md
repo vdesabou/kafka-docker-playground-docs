@@ -66,6 +66,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🔐 tiered-storage-with-aws: the broker gets no AWS session token (InvalidAccessKeyId with short-lived credentials) [#10937](https://github.com/vdesabou/kafka-docker-playground/issues/10937)
 - 🐛🔐 aws: the session token of a named profile in \~/.aws/credentials is ignored (InvalidClientTokenId) [#10919](https://github.com/vdesabou/kafka-docker-playground/issues/10919)
 - 🐛☸️ TLS variants of the Cassandra, Redis, Splunk and Debezium MySQL examples fail on CFK [#10895](https://github.com/vdesabou/kafka-docker-playground/issues/10895)
 - 🐛🧹 Cloud resources are left running when an example fails without a terminal: the cleanup stops at 'Continue (y/n)?' [#10873](https://github.com/vdesabou/kafka-docker-playground/issues/10873)
@@ -89,7 +90,6 @@
 - 🐛⚖️ Self-Balancing on sasl-plain, sasl-scram, sasl-ssl and 2way-ssl: controllers without the listener of the brokers [#10748](https://github.com/vdesabou/kafka-docker-playground/issues/10748)
 - 🐛🎛️ KRaft controllers: inter.broker.listener.name is a listener the brokers do not have [#10733](https://github.com/vdesabou/kafka-docker-playground/issues/10733)
 - 🐛🔐 Oracle Kerberos examples are skipped in CI: switch the worker to JDK 21 instead of exit 111 [#10728](https://github.com/vdesabou/kafka-docker-playground/issues/10728)
-
 ## November 2026
 ##### 🌟 Enhancements
 

@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🕸️ Add Neo4j Sink connector example [#10940](https://github.com/vdesabou/kafka-docker-playground/issues/10940)
 - 🧠🔐 ccloud fm-gcp examples: run without a service account key (provider integration, ADC, workload identity federation in CI) [#10924](https://github.com/vdesabou/kafka-docker-playground/issues/10924)
 - 🧠🔐 ccloud fm-aws examples: authenticate with a Confluent Cloud provider integration (no static AWS keys in the connector) [#10921](https://github.com/vdesabou/kafka-docker-playground/issues/10921)
 - 🧠🔐 ci: skip the Dynamics 365 CRM source example (client secret only, no static secrets in CI) [#10917](https://github.com/vdesabou/kafka-docker-playground/issues/10917)

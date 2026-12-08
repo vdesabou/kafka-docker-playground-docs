@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧹☁️ Remove the GitHub OIDC cloud logins of CI [#10963](https://github.com/vdesabou/kafka-docker-playground/issues/10963)
 - 🧠🔐 ci: scan commits for secrets with GitGuardian ggshield [#10955](https://github.com/vdesabou/kafka-docker-playground/issues/10955)
 - 👾🕸️ Add Neo4j Sink connector example [#10940](https://github.com/vdesabou/kafka-docker-playground/issues/10940)
 - 🧠🔐 ccloud fm-gcp examples: run without a service account key (provider integration, ADC, workload identity federation in CI) [#10924](https://github.com/vdesabou/kafka-docker-playground/issues/10924)

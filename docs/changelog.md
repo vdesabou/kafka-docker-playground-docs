@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠📦 3rd-party files with a public vendor download no longer need the S3 bucket [#10985](https://github.com/vdesabou/kafka-docker-playground/issues/10985)
 - 🧠🔑 aws check scoped to the example that runs, no on-prem logs for fully managed examples [#10980](https://github.com/vdesabou/kafka-docker-playground/issues/10980)
 - 🧹☁️ Remove the GitHub OIDC cloud logins of CI [#10963](https://github.com/vdesabou/kafka-docker-playground/issues/10963)
 - 🧠🔐 ci: scan commits for secrets with GitGuardian ggshield [#10955](https://github.com/vdesabou/kafka-docker-playground/issues/10955)

@@ -14,6 +14,7 @@
 - 🧠🔐 ci: skip the GCP examples that need a service account key (no static keys in CI) [#10913](https://github.com/vdesabou/kafka-docker-playground/issues/10913)
 - 🧠🔐 azure: CI logs in with GitHub OIDC (no client secret) [#10907](https://github.com/vdesabou/kafka-docker-playground/issues/10907)
 - 🧠🔐 account azure: use your own az login when no service principal is stored [#10905](https://github.com/vdesabou/kafka-docker-playground/issues/10905)
+- ⭐🔐 gcp: support ADC (Application Default Credentials) for self-managed examples and account gcp check [#10903](https://github.com/vdesabou/kafka-docker-playground/issues/10903)
 - 🧠🔐 account aws: support SSO / short-lived creds for the assume-role variants (second account) [#10902](https://github.com/vdesabou/kafka-docker-playground/issues/10902)
 - 👾🔐 Add CSFLE example with a real KMS (HashiCorp Vault) [#10893](https://github.com/vdesabou/kafka-docker-playground/issues/10893)
 - 👾🔓 Add Connect worker OAuth to Kafka + Schema Registry (no RBAC) example [#10892](https://github.com/vdesabou/kafka-docker-playground/issues/10892)

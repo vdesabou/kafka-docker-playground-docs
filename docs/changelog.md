@@ -69,6 +69,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🔐 fm-salesforce-bulkapi-source: log in with the JWT bearer flow [#10975](https://github.com/vdesabou/kafka-docker-playground/issues/10975)
 - 🐛🔑 pem-keystores: connect.key not readable by the connect container on Linux (Permission denied) [#10967](https://github.com/vdesabou/kafka-docker-playground/issues/10967)
 - 🐛🔐 Salesforce JWT examples fail instead of being skipped when CI can't download the keystore [#10966](https://github.com/vdesabou/kafka-docker-playground/issues/10966)
 - 🐛☁️ custom-connector-connect-aws-s3-sink: the AWS skip fails in the cleanup trap (--connector requires an argument) [#10965](https://github.com/vdesabou/kafka-docker-playground/issues/10965)

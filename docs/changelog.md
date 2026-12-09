@@ -69,6 +69,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🔑 pem-keystores: connect.key not readable by the connect container on Linux (Permission denied) [#10967](https://github.com/vdesabou/kafka-docker-playground/issues/10967)
 - 🐛☁️ CI fails every job when its AWS OIDC login is not configured [#10960](https://github.com/vdesabou/kafka-docker-playground/issues/10960)
 - 🐛🔐 tiered-storage-with-aws: the broker gets no AWS session token (InvalidAccessKeyId with short-lived credentials) [#10937](https://github.com/vdesabou/kafka-docker-playground/issues/10937)
 - 🐛🔐 aws: the session token of a named profile in \~/.aws/credentials is ignored (InvalidClientTokenId) [#10919](https://github.com/vdesabou/kafka-docker-playground/issues/10919)

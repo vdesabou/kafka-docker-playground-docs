@@ -12,6 +12,12 @@ the extra service principals (AZURE_LOGS_\*, AZURE_DATALAKE_\*,
 AZURE_COGNITIVE_\*) when they are set: locally the examples ignore them  
 and create their own Entra app.
 
+With `--example` (what `playground run` does before an Azure example),  
+only what that example needs counts: the resource providers of the  
+services it creates, the RBAC Administrator role when it assigns roles,  
+and a service principal when its connector authenticates with  
+`AZ_CLIENT_SECRET` (your az login is not enough there).
+
 Read-only, takes a few seconds. Needs az only without a service  
 principal, never Docker.
 
@@ -35,10 +41,18 @@ playground account azure check [OPTIONS]
 Default: `AZURE_SUBSCRIPTION_NAME` (environment, then secrets store),  
 else the only subscription the account can see.
 
+#### `--example EXAMPLE`
+
+📄 Check only what this example needs (path of its .sh)
+
 ## Examples
 
 ```bash
 playground account azure check
+```
+
+```bash
+playground account azure check --example connect/connect-azure-blob-storage-sink/azure-blob-storage-sink.sh
 ```
 
 

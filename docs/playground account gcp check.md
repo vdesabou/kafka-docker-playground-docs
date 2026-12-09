@@ -12,9 +12,14 @@ failure says whether the API is disabled, billing is off or a role is
 missing, and which examples it breaks. With ADC (no service account  
 key), it also lists the examples whose connector refuses ADC.
 
+With `--example` (what `playground run` does before a GCP example), a  
+service_account keyfile.json of the example folder is used like the  
+example does, and only that example counts: with ADC, an example whose  
+connector refuses ADC fails the check.
+
 Read-only, needs neither Docker nor gcloud, takes a few seconds.
 
-Exits with 1 when the key can't log in.
+Exits with 1 when the key can't log in, or when `--example` can't run with it.
 
 ## Usage
 
@@ -35,10 +40,18 @@ project the account can see.
 
 📄 Service account key file to check instead of the stored one (e.g. an example's keyfile.json)
 
+#### `--example EXAMPLE`
+
+📄 Check only what this example needs (path of its .sh)
+
 ## Examples
 
 ```bash
 playground account gcp check
+```
+
+```bash
+playground account gcp check --example ccloud/fm-gcp-gcs-sink/fully-managed-gcs-sink.sh
 ```
 
 ```bash

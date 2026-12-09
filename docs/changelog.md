@@ -71,6 +71,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛❄️ snowflake-sink-proxy.sh fails with connector 4.4.0+: jvm.proxy.\* renamed to snowflake.https.proxy.\* [#10983](https://github.com/vdesabou/kafka-docker-playground/issues/10983)
 - 🐛🔐 fm-salesforce-bulkapi-source: log in with the JWT bearer flow [#10975](https://github.com/vdesabou/kafka-docker-playground/issues/10975)
 - 🐛🔑 pem-keystores: connect.key not readable by the connect container on Linux (Permission denied) [#10967](https://github.com/vdesabou/kafka-docker-playground/issues/10967)
 - 🐛🔐 Salesforce JWT examples fail instead of being skipped when CI can't download the keystore [#10966](https://github.com/vdesabou/kafka-docker-playground/issues/10966)

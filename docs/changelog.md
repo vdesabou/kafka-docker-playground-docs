@@ -3,6 +3,8 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🔑 fm-gcp-firestore-sink: run without a GCP service account key (gcloud login) [#11004](https://github.com/vdesabou/kafka-docker-playground/issues/11004)
+- 🧠🔏 connect-databricks-delta-lake-sink: run without static staging keys (SSO / short-lived AWS credentials) [#10998](https://github.com/vdesabou/kafka-docker-playground/issues/10998)
 - 🧠📦 vendor-licensed 3rd-party files from a private release, readable by CI [#10987](https://github.com/vdesabou/kafka-docker-playground/issues/10987)
 - 🧠📦 3rd-party files with a public vendor download no longer need the S3 bucket [#10985](https://github.com/vdesabou/kafka-docker-playground/issues/10985)
 - 🧠🔑 aws check scoped to the example that runs, no on-prem logs for fully managed examples [#10980](https://github.com/vdesabou/kafka-docker-playground/issues/10980)
@@ -73,6 +75,8 @@
 
 ##### 🐛 Bugs
 
+- 🐛🧪 academy-intermediate lab: "new orders land in partition 3" checked before the producer sees the new partitions [#11002](https://github.com/vdesabou/kafka-docker-playground/issues/11002)
+- 🐛🔑 tools cert convert: the private key can't be copied on Linux (Permission denied), still logged ✅ [#10999](https://github.com/vdesabou/kafka-docker-playground/issues/10999)
 - 🐛❄️ snowflake-sink-proxy.sh fails with connector 4.4.0+: jvm.proxy.\* renamed to snowflake.https.proxy.\* [#10983](https://github.com/vdesabou/kafka-docker-playground/issues/10983)
 - 🐛🔐 fm-salesforce-bulkapi-source: log in with the JWT bearer flow [#10975](https://github.com/vdesabou/kafka-docker-playground/issues/10975)
 - 🐛🔑 pem-keystores: connect.key not readable by the connect container on Linux (Permission denied) [#10967](https://github.com/vdesabou/kafka-docker-playground/issues/10967)

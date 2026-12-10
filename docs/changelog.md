@@ -75,6 +75,8 @@
 
 ##### 🐛 Bugs
 
+- 🐛☸️ cfk: no Service for an extra pod whose compose ports are not indented under ports: (connect-neo4j-sink) [#11030](https://github.com/vdesabou/kafka-docker-playground/issues/11030)
+- 🐛⚖️ auto-data-balancer: the rebalancer moves nothing when the disk has less than 20% free space [#11028](https://github.com/vdesabou/kafka-docker-playground/issues/11028)
 - 🐛🐳 SAP HANA examples: saplabs/hanaexpress image tag removed from Docker Hub [#11006](https://github.com/vdesabou/kafka-docker-playground/issues/11006)
 - 🐛🧪 academy-intermediate lab: "new orders land in partition 3" checked before the producer sees the new partitions [#11002](https://github.com/vdesabou/kafka-docker-playground/issues/11002)
 - 🐛🔑 tools cert convert: the private key can't be copied on Linux (Permission denied), still logged ✅ [#10999](https://github.com/vdesabou/kafka-docker-playground/issues/10999)

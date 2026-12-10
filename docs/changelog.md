@@ -75,6 +75,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🐳 SAP HANA examples: saplabs/hanaexpress image tag removed from Docker Hub [#11006](https://github.com/vdesabou/kafka-docker-playground/issues/11006)
 - 🐛🧪 academy-intermediate lab: "new orders land in partition 3" checked before the producer sees the new partitions [#11002](https://github.com/vdesabou/kafka-docker-playground/issues/11002)
 - 🐛🔑 tools cert convert: the private key can't be copied on Linux (Permission denied), still logged ✅ [#10999](https://github.com/vdesabou/kafka-docker-playground/issues/10999)
 - 🐛❄️ snowflake-sink-proxy.sh fails with connector 4.4.0+: jvm.proxy.\* renamed to snowflake.https.proxy.\* [#10983](https://github.com/vdesabou/kafka-docker-playground/issues/10983)

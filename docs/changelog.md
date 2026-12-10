@@ -75,6 +75,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🔐 connect-config-providers: the REST API masks the ${…} references, the check of the example never passes in CI [#11035](https://github.com/vdesabou/kafka-docker-playground/issues/11035)
 - 🐛📥 examples: a failed wget -q download ends the example without any message [#11032](https://github.com/vdesabou/kafka-docker-playground/issues/11032)
 - 🐛☸️ cfk: no Service for an extra pod whose compose ports are not indented under ports: (connect-neo4j-sink) [#11030](https://github.com/vdesabou/kafka-docker-playground/issues/11030)
 - 🐛⚖️ auto-data-balancer: the rebalancer moves nothing when the disk has less than 20% free space [#11028](https://github.com/vdesabou/kafka-docker-playground/issues/11028)

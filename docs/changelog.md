@@ -78,6 +78,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛❄️ jdbc-snowflake-sink example: outdated caveats, timestamps written shifted without a UTC session time zone [#11075](https://github.com/vdesabou/kafka-docker-playground/issues/11075)
 - 🐛❄️ jdbc-snowflake-source example: outdated caveats (TIMESTAMPTZ, CP 8) and rows re-sent without a UTC session time zone [#11072](https://github.com/vdesabou/kafka-docker-playground/issues/11072)
 - 🐛📤 playground topic produce generates invalid json schema records (formats, bounds, oneOf, --no-null, Connect annotations) [#11066](https://github.com/vdesabou/kafka-docker-playground/issues/11066)
 - 🐛📤 playground topic produce generates invalid protobuf records (maps, oneof, bytes, well-known types, imports) [#11064](https://github.com/vdesabou/kafka-docker-playground/issues/11064)

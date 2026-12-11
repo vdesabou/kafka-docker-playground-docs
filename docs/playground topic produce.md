@@ -9,10 +9,15 @@ a schema, in avro, json schema or protobuf, and it registers the
 schema and produces `--nb-messages` records of realistic random data.  
 The topic is created if it does not exist.
 
-With avro, the values are picked from the field names (email, phone,  
-city, country, url, uuid, price, age, description…), a plain id or  
-count stays a sequence. To choose the generator of a field, add a  
-faker attribute to it, any method of https://fakerjs.dev/api/ with its  
+With avro and protobuf, the values are picked from the field names  
+(email, phone, city, country, url, uuid, price, age, description…), a  
+plain id or count stays a sequence. With protobuf, the records are the  
+proto3 JSON of the first message of the schema: enums, maps, oneofs,  
+well-known types, google/type and confluent/type/decimal imports are  
+supported (see @predefined-schemas/protobuf/complex.proto).
+
+With avro, to choose the generator of a field, add a faker attribute  
+to it, any method of https://fakerjs.dev/api/ with its  
 arguments, also for decimals, dates and timestamps (see examples and  
 @predefined-schemas/avro/customer.avsc):  
 {"name": "flight", "type": "string", "faker": "airline.flightNumber"}  
@@ -89,7 +94,7 @@ Otherwise, the key will be same for all records.
 
 🔮 Format of `--value`, instead of detecting it from its content
 
-Detection looks for keywords (proto3, "type": "object", "_meta", CREATE TABLE, arg.properties,  
+Detection looks for keywords (proto3 or proto2, or a protobuf message declaration, "type": "object", "_meta", CREATE TABLE, arg.properties,  
 "type": "record"), so a raw payload containing one of them is not sent as raw data:  
 use `--value-format` raw in that case.
 
@@ -147,9 +152,8 @@ default is 300000
 
 🔨 Max number of different messages to generate.
 
-- when protobuf is used, default is 50 as protobuf generation is really slow
 - when json or sql datagen format is used, default is 1000
-- when `--record-size` is set (avro, json-schema, datagen), default is 100
+- when `--record-size` is set (avro, json-schema, protobuf, datagen), default is 100
 - when `--nb-messages` is set to -1, default is 1000 (at most)
 - otherwise default is 100000
 
@@ -678,6 +682,20 @@ message Customer {
     string first_name = 2;
     string last_name = 3;
     string address = 4;
+}
+EOF
+
+# protobuf: enum, nested messages, map, oneof, Timestamp, google.type.Date, decimal…
+playground topic produce -t topic-proto-complex --nb-messages 10 --value @predefined-schemas/protobuf/complex.proto
+
+# proto2 (or no syntax line) is detected too
+playground topic produce -t topic-proto2 --nb-messages 3 << 'EOF'
+syntax = "proto2";
+
+message Payment {
+    required string id = 1;
+    required double amount = 2;
+    optional string currency = 3;
 }
 EOF
 

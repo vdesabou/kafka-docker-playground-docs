@@ -9,29 +9,6 @@ a schema, in avro, json schema or protobuf, and it registers the
 schema and produces `--nb-messages` records of realistic random data.  
 The topic is created if it does not exist.
 
-With avro, json schema and protobuf, the values are picked from the  
-field names (email, phone, city, country, url, uuid, price, age,  
-description…), with avro and protobuf a plain id or count stays a  
-sequence. With json schema, every record is valid for the Schema  
-Registry validator (formats, bounds, Connect annotations, oneOf,  
-if/then/else on an enum…, see @predefined-schemas/json-schema/complex.json).  
-With protobuf, the records are the  
-proto3 JSON of the first message of the schema: enums, maps, oneofs,  
-well-known types, google/type and confluent/type/decimal imports are  
-supported (see @predefined-schemas/protobuf/complex.proto).
-
-With avro, to choose the generator of a field, add a faker attribute  
-to it, any method of https://fakerjs.dev/api/ with its  
-arguments, also for decimals, dates and timestamps (see examples and  
-@predefined-schemas/avro/customer.avsc):  
-{"name": "flight", "type": "string", "faker": "airline.flightNumber"}  
-{"name": "qty", "type": "int", "faker": "number.int({ min: 1, max: 6 })"}
-
-With json schema, the faker attribute is a method, or a method with its  
-arguments as a JSON array:  
-"flight": {"type": "string", "faker": "airline.flightNumber"}  
-"qty": {"type": "integer", "faker": {"number.int": [{"min": 1, "max": 6}]}}
-
 Three ways to say what to send:
 
 - **a schema on stdin**: generated data matching that schema
@@ -103,7 +80,7 @@ Otherwise, the key will be same for all records.
 
 🔮 Format of `--value`, instead of detecting it from its content
 
-Detection looks for keywords (proto3 or proto2, or a protobuf message declaration, "type": "object" or "$schema", "_meta", CREATE TABLE, arg.properties,  
+Detection looks for keywords (proto3, "type": "object", "_meta", CREATE TABLE, arg.properties,  
 "type": "record"), so a raw payload containing one of them is not sent as raw data:  
 use `--value-format` raw in that case.
 
@@ -161,8 +138,9 @@ default is 300000
 
 🔨 Max number of different messages to generate.
 
+- when protobuf is used, default is 50 as protobuf generation is really slow
 - when json or sql datagen format is used, default is 1000
-- when `--record-size` is set (avro, json-schema, protobuf, datagen), default is 100
+- when `--record-size` is set (avro, json-schema, datagen), default is 100
 - when `--nb-messages` is set to -1, default is 1000 (at most)
 - otherwise default is 100000
 
@@ -359,39 +337,6 @@ are consumed, or 60 seconds).
 #### `--delete-topic`
 
 ❌ Delete topic and associated schema/subject if applicable before producing data.
-
-#### `--reference REFERENCE`
-
-🖇️ Schema reference: a schema used by the value schema (avro, json-schema or protobuf, the same format as `--value`)
-
-See docs: https://docs.confluent.io/platform/current/schema-registry/fundamentals/serdes-develop/index.html#schema-references
-
-Each reference is registered in the subject named after it, which is also the name of the reference:
-
-- avro: the full name (namespace.name) of the record, enum or fixed, used as a type in the value schema
-
-- json-schema: its $id, used in a $ref of the value schema
-
-- protobuf: the import of the value schema with the same file name (import "address.proto" for address.proto), or
-
-the imports in order for a schema given inline
-
-The value schema is then produced with value.refs (registered with its references by the console producer).
-
-🎓 Tip: you can pass multiple references by specifying `--reference` multiple times. A reference that uses another one  
-is registered with it: pass the references in dependency order.
-
-🔥 You can either:
-
-- Set your own schema within single quotes (see examples)
-
-- Use completion to select predefined schemas (predefined-schemas/`<format>`/schema-reference/) or use your own schema
-
-file 🎓 Tip: use `<tab>` completion to trigger fzf completion
-
-| Attributes      | &nbsp;
-|-----------------|-------------
-| Repeatable:     |  ✓ Yes
 
 #### `--validate-config VALIDATE-CONFIG`
 
@@ -593,12 +538,6 @@ EOF
 
 playground  topic produce -t topic-datagen-json-schema --nb-messages 1 --value predefined-schemas/datagen/purchase.avro --derive-value-schema-as JSON 
 
-playground topic produce -t customer-avro --nb-messages 10 --value @predefined-schemas/avro/schema-reference/customer.avsc --reference @predefined-schemas/avro/schema-reference/address.avsc --reference @predefined-schemas/avro/schema-reference/email.avsc
-
-playground topic produce -t customer-json-schema --nb-messages 10 --value @predefined-schemas/json-schema/schema-reference/customer.json --reference @predefined-schemas/json-schema/schema-reference/address.json --reference @predefined-schemas/json-schema/schema-reference/email.json
-
-playground topic produce -t customer-protobuf --nb-messages 10 --value @predefined-schemas/protobuf/schema-reference/customer.proto --reference @predefined-schemas/protobuf/schema-reference/address.proto --reference @predefined-schemas/protobuf/schema-reference/email.proto
-
 playground topic produce -t topic-avro --nb-messages 10 << 'EOF'
 {
   "fields": [
@@ -652,41 +591,6 @@ playground topic produce -t topic-avro --nb-messages 10 << 'EOF'
 }
 EOF
 
-# avro: values picked from the field names (email, city, uuid, price…)
-# "faker": any method of https://fakerjs.dev/api/, with its arguments
-playground topic produce -t topic-avro-faker --nb-messages 5 << 'EOF'
-{
-  "type": "record",
-  "name": "Booking",
-  "namespace": "com.github.vdesabou",
-  "fields": [
-    {"name": "booking_id",
-     "type": {"type": "string", "logicalType": "uuid"}},
-    {"name": "email", "type": "string"},
-    {"name": "phone", "type": ["null", "string"], "default": null},
-    {"name": "city", "type": "string"},
-    {"name": "price", "type": "double"},
-    {"name": "status", "type": "string",
-     "faker": "helpers.arrayElement(['CONFIRMED', 'CANCELLED'])"},
-    {"name": "passengers", "type": "int",
-     "faker": "number.int({ min: 1, max: 6 })"},
-    {"name": "flight", "type": "string",
-     "faker": "airline.flightNumber({ addLeadingZeros: true })"},
-    {"name": "airport", "type": "string", "faker": "airline.airport"},
-    {"name": "seat", "type": ["null", "string"], "default": null,
-     "faker": "airline.seat"},
-    {"name": "fare",
-     "type": {"type": "bytes", "logicalType": "decimal",
-              "precision": 10, "scale": 2},
-     "faker": "number.float({ min: 50, max: 2000, fractionDigits: 2 })"},
-    {"name": "booked_at",
-     "type": {"type": "long", "logicalType": "timestamp-millis"},
-     "faker": "date.recent({ days: 60 })"},
-    {"name": "comment", "type": "string", "faker": "hacker.phrase"}
-  ]
-}
-EOF
-
 playground topic produce -t topic-json-schema --nb-messages 3 << 'EOF'
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
@@ -730,23 +634,6 @@ message Customer {
     string first_name = 2;
     string last_name = 3;
     string address = 4;
-}
-EOF
-
-# json schema: formats, bounds, oneOf, if / then / else, dependencies, $ref, uniqueItems, faker attribute…
-playground topic produce -t topic-json-schema-complex --nb-messages 10 --value @predefined-schemas/json-schema/complex.json
-
-# protobuf: enum, nested messages, map, oneof, Timestamp, google.type.Date, decimal…
-playground topic produce -t topic-proto-complex --nb-messages 10 --value @predefined-schemas/protobuf/complex.proto
-
-# proto2 (or no syntax line) is detected too
-playground topic produce -t topic-proto2 --nb-messages 3 << 'EOF'
-syntax = "proto2";
-
-message Payment {
-    required string id = 1;
-    required double amount = 2;
-    optional string currency = 3;
 }
 EOF
 

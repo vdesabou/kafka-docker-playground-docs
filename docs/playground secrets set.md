@@ -15,7 +15,8 @@ the backend currently configured.
 
 🎓 Tip: set the config key secrets.github-repo and every value stored  
 here is also pushed to that repository's GitHub Actions secrets  
-(not when `PLAYGROUND_SECRETS_DIR` points at another store).
+(not when `PLAYGROUND_SECRETS_DIR` points at another store), and  
+`playground secrets unset` removes it from there.
 
 ## Usage
 

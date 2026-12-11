@@ -77,6 +77,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛📤 playground topic produce generates invalid json schema records (formats, bounds, oneOf, --no-null, Connect annotations) [#11066](https://github.com/vdesabou/kafka-docker-playground/issues/11066)
 - 🐛📤 playground topic produce generates invalid protobuf records (maps, oneof, bytes, well-known types, imports) [#11064](https://github.com/vdesabou/kafka-docker-playground/issues/11064)
 - 🐛⚙️ CI: targeted runs publish no result since download-artifact v8, fixed tests get their 🔥 issue back [#11052](https://github.com/vdesabou/kafka-docker-playground/issues/11052)
 - 🧹🌐 ccloud/haproxy: generic SNI passthrough, runnable again and tested in CI [#11037](https://github.com/vdesabou/kafka-docker-playground/issues/11037)

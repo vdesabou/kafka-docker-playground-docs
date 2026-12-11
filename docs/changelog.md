@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠📨 topic produce: realistic Avro values from the field names, and a faker attribute [#11061](https://github.com/vdesabou/kafka-docker-playground/issues/11061)
 - 🧠🔥 CI issues: a failure digest of the sanitized output instead of no log [#11055](https://github.com/vdesabou/kafka-docker-playground/issues/11055)
 - 🧠🔑 fm-gcp-firestore-sink: run without a GCP service account key (gcloud login) [#11004](https://github.com/vdesabou/kafka-docker-playground/issues/11004)
 - 🧠🔏 connect-databricks-delta-lake-sink: run without static staging keys (SSO / short-lived AWS credentials) [#10998](https://github.com/vdesabou/kafka-docker-playground/issues/10998)
@@ -115,6 +116,7 @@
 - 🐛⚖️ Self-Balancing on sasl-plain, sasl-scram, sasl-ssl and 2way-ssl: controllers without the listener of the brokers [#10748](https://github.com/vdesabou/kafka-docker-playground/issues/10748)
 - 🐛🎛️ KRaft controllers: inter.broker.listener.name is a listener the brokers do not have [#10733](https://github.com/vdesabou/kafka-docker-playground/issues/10733)
 - 🐛🔐 Oracle Kerberos examples are skipped in CI: switch the worker to JDK 21 instead of exit 111 [#10728](https://github.com/vdesabou/kafka-docker-playground/issues/10728)
+
 ## November 2026
 ##### 🌟 Enhancements
 

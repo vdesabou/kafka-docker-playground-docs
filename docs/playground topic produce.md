@@ -360,6 +360,39 @@ are consumed, or 60 seconds).
 
 ❌ Delete topic and associated schema/subject if applicable before producing data.
 
+#### `--reference REFERENCE`
+
+🖇️ Schema reference: a schema used by the value schema (avro, json-schema or protobuf, the same format as `--value`)
+
+See docs: https://docs.confluent.io/platform/current/schema-registry/fundamentals/serdes-develop/index.html#schema-references
+
+Each reference is registered in the subject named after it, which is also the name of the reference:
+
+- avro: the full name (namespace.name) of the record, enum or fixed, used as a type in the value schema
+
+- json-schema: its $id, used in a $ref of the value schema
+
+- protobuf: the import of the value schema with the same file name (import "address.proto" for address.proto), or
+
+the imports in order for a schema given inline
+
+The value schema is then produced with value.refs (registered with its references by the console producer).
+
+🎓 Tip: you can pass multiple references by specifying `--reference` multiple times. A reference that uses another one  
+is registered with it: pass the references in dependency order.
+
+🔥 You can either:
+
+- Set your own schema within single quotes (see examples)
+
+- Use completion to select predefined schemas (predefined-schemas/`<format>`/schema-reference/) or use your own schema
+
+file 🎓 Tip: use `<tab>` completion to trigger fzf completion
+
+| Attributes      | &nbsp;
+|-----------------|-------------
+| Repeatable:     |  ✓ Yes
+
 #### `--validate-config VALIDATE-CONFIG`
 
 🔩 Converter configuration parameters to use
@@ -559,6 +592,12 @@ playground topic produce -t topic-datagen-users --nb-messages 10 << 'EOF'
 EOF
 
 playground  topic produce -t topic-datagen-json-schema --nb-messages 1 --value predefined-schemas/datagen/purchase.avro --derive-value-schema-as JSON 
+
+playground topic produce -t customer-avro --nb-messages 10 --value @predefined-schemas/avro/schema-reference/customer.avsc --reference @predefined-schemas/avro/schema-reference/address.avsc --reference @predefined-schemas/avro/schema-reference/email.avsc
+
+playground topic produce -t customer-json-schema --nb-messages 10 --value @predefined-schemas/json-schema/schema-reference/customer.json --reference @predefined-schemas/json-schema/schema-reference/address.json --reference @predefined-schemas/json-schema/schema-reference/email.json
+
+playground topic produce -t customer-protobuf --nb-messages 10 --value @predefined-schemas/protobuf/schema-reference/customer.proto --reference @predefined-schemas/protobuf/schema-reference/address.proto --reference @predefined-schemas/protobuf/schema-reference/email.proto
 
 playground topic produce -t topic-avro --nb-messages 10 << 'EOF'
 {

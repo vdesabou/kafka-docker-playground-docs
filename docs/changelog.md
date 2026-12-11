@@ -116,6 +116,7 @@
 - 🐛⚖️ Self-Balancing on sasl-plain, sasl-scram, sasl-ssl and 2way-ssl: controllers without the listener of the brokers [#10748](https://github.com/vdesabou/kafka-docker-playground/issues/10748)
 - 🐛🎛️ KRaft controllers: inter.broker.listener.name is a listener the brokers do not have [#10733](https://github.com/vdesabou/kafka-docker-playground/issues/10733)
 - 🐛🔐 Oracle Kerberos examples are skipped in CI: switch the worker to JDK 21 instead of exit 111 [#10728](https://github.com/vdesabou/kafka-docker-playground/issues/10728)
+- 🐛📤 playground topic produce not generating enum data with protobuf [#6391](https://github.com/vdesabou/kafka-docker-playground/issues/6391)
 
 ## November 2026
 ##### 🌟 Enhancements

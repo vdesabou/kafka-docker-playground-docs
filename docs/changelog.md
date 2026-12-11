@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🔥 CI issues: a failure digest of the sanitized output instead of no log [#11055](https://github.com/vdesabou/kafka-docker-playground/issues/11055)
 - 🧠🔑 fm-gcp-firestore-sink: run without a GCP service account key (gcloud login) [#11004](https://github.com/vdesabou/kafka-docker-playground/issues/11004)
 - 🧠🔏 connect-databricks-delta-lake-sink: run without static staging keys (SSO / short-lived AWS credentials) [#10998](https://github.com/vdesabou/kafka-docker-playground/issues/10998)
 - 🧠📦 vendor-licensed 3rd-party files from a private release, readable by CI [#10987](https://github.com/vdesabou/kafka-docker-playground/issues/10987)

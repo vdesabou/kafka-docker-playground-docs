@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🖇️ playground topic produce --reference: schema references for Avro, JSON Schema and Protobuf, with a full example [#11068](https://github.com/vdesabou/kafka-docker-playground/issues/11068)
 - 🧠📨 topic produce: realistic Avro values from the field names, and a faker attribute [#11061](https://github.com/vdesabou/kafka-docker-playground/issues/11061)
 - 🧠🔥 CI issues: a failure digest of the sanitized output instead of no log [#11055](https://github.com/vdesabou/kafka-docker-playground/issues/11055)
 - 🧠🔑 fm-gcp-firestore-sink: run without a GCP service account key (gcloud login) [#11004](https://github.com/vdesabou/kafka-docker-playground/issues/11004)

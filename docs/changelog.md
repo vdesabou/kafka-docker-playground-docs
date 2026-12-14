@@ -79,6 +79,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🔐 firebase examples: Realtime Database can be left publicly readable and writable [#11091](https://github.com/vdesabou/kafka-docker-playground/issues/11091)
 - 🐛🔥 get-ci-result: a job whose name GitHub truncated is reported as stale [#11082](https://github.com/vdesabou/kafka-docker-playground/issues/11082)
 - 🐛❄️ jdbc-snowflake-sink example: outdated caveats, timestamps written shifted without a UTC session time zone [#11075](https://github.com/vdesabou/kafka-docker-playground/issues/11075)
 - 🐛❄️ jdbc-snowflake-source example: outdated caveats (TIMESTAMPTZ, CP 8) and rows re-sent without a UTC session time zone [#11072](https://github.com/vdesabou/kafka-docker-playground/issues/11072)

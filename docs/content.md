@@ -449,8 +449,8 @@ Client-side field level encryption (CSFLE) encrypts the fields of a schema tagge
 
 #### ⚡ Lightning Tables and Real-Time Context Engine
 
-- [Lightning Tables on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/lightning-tables): a topic materialized as a table for low-latency SQL, queried with `confluent lightning query`, the HTTP query API and the Confluent JDBC driver (sqlline), in append mode and in upsert mode (compacted topic, updates and tombstones) &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green)   
-- [Real-Time Context Engine on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/rtce): the MCP endpoint of a Lightning Table called with `curl` like an AI agent does (`listTopics`, `getMetadata`, `queryData`) &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green)   
+- [Lightning Tables on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/lightning-tables): a topic materialized as a table for low-latency SQL, queried with `confluent lightning query`, the HTTP query API and the Confluent JDBC driver (sqlline), in append mode and in upsert mode (compacted topic, updates and tombstones) &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI ok](https://img.shields.io/badge/3/3-ok!-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/49263313485/job/151562552790)  
+- [Real-Time Context Engine on Confluent Cloud](https://github.com/vdesabou/kafka-docker-playground/tree/master/ccloud/rtce): the MCP endpoint of a Lightning Table called with `curl` like an AI agent does (`listTopics`, `getMetadata`, `queryData`) &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI ok](https://img.shields.io/badge/1/1-ok!-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/49258896543/job/151547546411)  
 
 #### 🧊 Tableflow
 

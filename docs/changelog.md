@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾⚡ Add Lightning Tables and Real-Time Context Engine examples [#11089](https://github.com/vdesabou/kafka-docker-playground/issues/11089)
 - 🧠🖇️ playground topic produce --reference: schema references for Avro, JSON Schema and Protobuf, with a full example [#11068](https://github.com/vdesabou/kafka-docker-playground/issues/11068)
 - 🧠📨 topic produce: realistic Avro values from the field names, and a faker attribute [#11061](https://github.com/vdesabou/kafka-docker-playground/issues/11061)
 - 🧠🔥 CI issues: a failure digest of the sanitized output instead of no log [#11055](https://github.com/vdesabou/kafka-docker-playground/issues/11055)

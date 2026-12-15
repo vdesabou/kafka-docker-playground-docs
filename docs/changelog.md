@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾⚖️ Add exactly-once source / per-connector offsets topic and tasks.max.enforce examples [#11113](https://github.com/vdesabou/kafka-docker-playground/issues/11113)
 - 👾🔁 Add errors.retry.timeout example: which converter errors are retried before the DLQ [#11108](https://github.com/vdesabou/kafka-docker-playground/issues/11108)
 - 👾🧩 Add Connect plugin discovery example (KIP-898 plugin.discovery, connect-plugin-path) [#11105](https://github.com/vdesabou/kafka-docker-playground/issues/11105)
 - 👾⚖️ Add Connect worker rebalancing example, playground container stop|start, connector status flags tasks of a dead worker [#11101](https://github.com/vdesabou/kafka-docker-playground/issues/11101)

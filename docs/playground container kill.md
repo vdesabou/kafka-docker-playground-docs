@@ -4,7 +4,9 @@
 
 Stops the container abruptly, without letting it shut down cleanly,  
 which is how you simulate a crash. Bring it back with  
-`playground container recreate`.
+`playground container start` (or `playground container recreate`).
+
+🎓 Tip: `playground container stop` is the clean shutdown (SIGTERM)
 
 ## Usage
 

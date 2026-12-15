@@ -64,6 +64,8 @@ playground container COMMAND
 - [resume](playground%20container%20resume) - ⏯️ Resume a container
 - [set-environment-variables](playground%20container%20set-environment-variables) - 📦 Set environment variable(s) for a container
 - [ssh](playground%20container%20ssh) - 🛬 SSH into container
+- [start](playground%20container%20start) - ▶️ Start a stopped container
+- [stop](playground%20container%20stop) - 🛑 Stop a container cleanly
 - [update](playground%20container%20update) - ✍️ Edit and apply runtime container/pod definition
 
 

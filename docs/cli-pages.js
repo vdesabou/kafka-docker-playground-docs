@@ -276,6 +276,8 @@ window.KDP_CLI_PAGES = [
   "/playground%20container%20resume",
   "/playground%20container%20set-environment-variables",
   "/playground%20container%20ssh",
+  "/playground%20container%20start",
+  "/playground%20container%20stop",
   "/playground%20container%20update",
   "/playground%20container",
   "/playground%20control-center%20alerts",

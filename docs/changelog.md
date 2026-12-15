@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🗺️ playground status: verdict line, --json / --fail-on-error, other checkouts, faults, web UIs, sink lag [#11100](https://github.com/vdesabou/kafka-docker-playground/issues/11100)
 - 👾🌀 Add WarpStream example [#11096](https://github.com/vdesabou/kafka-docker-playground/issues/11096)
 - 👾🗄️ Add Cassandra Sink Fully Managed Connector example [#11093](https://github.com/vdesabou/kafka-docker-playground/issues/11093)
 - 👾⚡ Add Lightning Tables and Real-Time Context Engine examples [#11089](https://github.com/vdesabou/kafka-docker-playground/issues/11089)

@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🌀 Add WarpStream example [#11096](https://github.com/vdesabou/kafka-docker-playground/issues/11096)
 - 👾🗄️ Add Cassandra Sink Fully Managed Connector example [#11093](https://github.com/vdesabou/kafka-docker-playground/issues/11093)
 - 👾⚡ Add Lightning Tables and Real-Time Context Engine examples [#11089](https://github.com/vdesabou/kafka-docker-playground/issues/11089)
 - 🧠🖇️ playground topic produce --reference: schema references for Avro, JSON Schema and Protobuf, with a full example [#11068](https://github.com/vdesabou/kafka-docker-playground/issues/11068)
@@ -80,6 +81,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🎲 topic produce: a regex in arg.properties stops at "generating value data..." without an error [#11097](https://github.com/vdesabou/kafka-docker-playground/issues/11097)
 - 🐛🔐 firebase examples: Realtime Database can be left publicly readable and writable [#11091](https://github.com/vdesabou/kafka-docker-playground/issues/11091)
 - 🐛🔥 get-ci-result: a job whose name GitHub truncated is reported as stale [#11082](https://github.com/vdesabou/kafka-docker-playground/issues/11082)
 - 🐛❄️ jdbc-snowflake-sink example: outdated caveats, timestamps written shifted without a UTC session time zone [#11075](https://github.com/vdesabou/kafka-docker-playground/issues/11075)

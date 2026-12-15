@@ -62,7 +62,7 @@ playground topic produce [OPTIONS]
 
 - You can also generate json data using json or sql format using syntax from https://github.com/MaterializeInc/datagen
 
-- You can also generate json data using syntax from https://github.com/vdesabou/avro-random-generator (same as datagen source connector)
+- You can also generate json data using syntax from https://github.com/vdesabou/avro-random-generator (same as datagen source connector). Its "regex" uses the dk.brics.automaton syntax: write a literal @ as [@] (a bare @ means any string)
 
 - Use completion to select predefined schemas (or use your own schema file) 🎓 Tip: use `<tab>` completion to trigger fzf completion
 
@@ -89,7 +89,7 @@ Otherwise, the key will be same for all records.
 
 - You can also generate json data using json or sql format using syntax from https://github.com/MaterializeInc/datagen
 
-- You can also generate json data using syntax from https://github.com/vdesabou/avro-random-generator (same as datagen source connector)
+- You can also generate json data using syntax from https://github.com/vdesabou/avro-random-generator (same as datagen source connector). Its "regex" uses the dk.brics.automaton syntax: write a literal @ as [@] (a bare @ means any string)
 
 - Use completion to select predefined schemas (or use your own schema file) 🎓 Tip: use `<tab>` completion to trigger fzf completion
 

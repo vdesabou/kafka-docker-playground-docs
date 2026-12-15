@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 👾🔁 Add errors.retry.timeout example: which converter errors are retried before the DLQ [#11108](https://github.com/vdesabou/kafka-docker-playground/issues/11108)
 - 👾🧩 Add Connect plugin discovery example (KIP-898 plugin.discovery, connect-plugin-path) [#11105](https://github.com/vdesabou/kafka-docker-playground/issues/11105)
 - 👾⚖️ Add Connect worker rebalancing example, playground container stop|start, connector status flags tasks of a dead worker [#11101](https://github.com/vdesabou/kafka-docker-playground/issues/11101)
 - 🧠🗺️ playground status: verdict line, --json / --fail-on-error, other checkouts, faults, web UIs, sink lag [#11100](https://github.com/vdesabou/kafka-docker-playground/issues/11100)

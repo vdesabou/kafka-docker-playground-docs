@@ -242,6 +242,7 @@ window.KDP_CLI_PAGES = [
   "/playground%20connector%20validate",
   "/playground%20connector%20versions",
   "/playground%20connector%20wait",
+  "/playground%20connector%20worker-health",
   "/playground%20connector-plugin%20changelog",
   "/playground%20connector-plugin%20config-diff",
   "/playground%20connector-plugin%20config-key",

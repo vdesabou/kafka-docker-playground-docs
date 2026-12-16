@@ -135,6 +135,7 @@ playground connector COMMAND
 - [validate](playground%20connector%20validate) - ✅ Validate a connector config without creating the connector
 - [versions](playground%20connector%20versions) - 🧞 Get current and latest versions available on Confluent Hub for connector(s) used in example
 - [wait](playground%20connector%20wait) - ⏳ Wait for connectors to reach a state
+- [worker-health](playground%20connector%20worker-health) - 🩺 Health of the Connect workers (GET /health, KIP-1017)
 
 ## Examples
 

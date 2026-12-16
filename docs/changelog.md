@@ -87,6 +87,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛📥 Maven Central 429 Too Many Requests fails CI downloads: fall back to its Google mirror [#11120](https://github.com/vdesabou/kafka-docker-playground/issues/11120)
 - 🐛⏸️ connector offsets alter|reset resumes a PAUSED connector, and lab of a source created STOPPED [#11109](https://github.com/vdesabou/kafka-docker-playground/issues/11109)
 - 🐛🎲 topic produce: a regex in arg.properties stops at "generating value data..." without an error [#11097](https://github.com/vdesabou/kafka-docker-playground/issues/11097)
 - 🐛🔐 firebase examples: Realtime Database can be left publicly readable and writable [#11091](https://github.com/vdesabou/kafka-docker-playground/issues/11091)

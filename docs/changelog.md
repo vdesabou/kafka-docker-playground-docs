@@ -89,6 +89,7 @@
 
 ##### 🐛 Bugs
 
+- 🐛🛠️ repro bootstrap fails on a file name with a space and reports 0 reproduction models available [#11140](https://github.com/vdesabou/kafka-docker-playground/issues/11140)
 - 🐛📦 container set-environment-variables --env "NAME=value" breaks every later call [#11136](https://github.com/vdesabou/kafka-docker-playground/issues/11136)
 - 🐛💬 Run the MQTT Proxy example in CI with the last 7.9 proxy release [#11129](https://github.com/vdesabou/kafka-docker-playground/issues/11129)
 - 🐛🦭 connect-worker-health: the latency rule misses the restarted worker on podman (new IP) [#11127](https://github.com/vdesabou/kafka-docker-playground/issues/11127)

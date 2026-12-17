@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- ⭐🏦 Licensing deep dive and lab, remove ccloud/connect-centralized-license [#11133](https://github.com/vdesabou/kafka-docker-playground/issues/11133)
 - 🧹👽 Turn the KIP-1054 external schemas example into a real test, with the failure it fixes [#11131](https://github.com/vdesabou/kafka-docker-playground/issues/11131)
 - 🧹🏷️ Tag the security group created by the Redshift examples [#11118](https://github.com/vdesabou/kafka-docker-playground/issues/11118)
 - 👾⚖️ Add exactly-once source / per-connector offsets topic and tasks.max.enforce examples [#11113](https://github.com/vdesabou/kafka-docker-playground/issues/11113)

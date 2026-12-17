@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧹👽 Turn the KIP-1054 external schemas example into a real test, with the failure it fixes [#11131](https://github.com/vdesabou/kafka-docker-playground/issues/11131)
 - 🧹🏷️ Tag the security group created by the Redshift examples [#11118](https://github.com/vdesabou/kafka-docker-playground/issues/11118)
 - 👾⚖️ Add exactly-once source / per-connector offsets topic and tasks.max.enforce examples [#11113](https://github.com/vdesabou/kafka-docker-playground/issues/11113)
 - 👾🔁 Add errors.retry.timeout example: which converter errors are retried before the DLQ [#11108](https://github.com/vdesabou/kafka-docker-playground/issues/11108)

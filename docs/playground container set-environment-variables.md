@@ -34,7 +34,7 @@ playground container set-environment-variables [OPTIONS]
 
 #### `--env ENV`
 
-📦 Environment variables to set
+📦 Environment variables to set, as "NAME: value" (or "NAME=value")
 
 🎓 Tip: you can pass multiple environment variables by specifying `--env` multiple times
 

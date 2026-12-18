@@ -324,7 +324,7 @@ Flink UI and REST API: http://127.0.0.1:18081
 
 By default, Conduktor Platform container is not started for every test
 
-Conduktor is reachable at http://127.0.0.1:8080/console (admin/admin)
+Conduktor is reachable at http://127.0.0.1:8080/console (create your admin account on first launch)
 
 #### `--enable-multiple-brokers`
 

@@ -21,7 +21,7 @@ playground connector-plugin sourcecode [OPTIONS]
 
 #### `GH_TOKEN`
 
-🔑 GitHub token, needed for fully managed connectors (cc-docker-connect is private)
+🔑 GitHub token, needed for fully managed connectors (the repository is private)
 
 #### `GITHUB_TOKEN`
 
@@ -51,7 +51,7 @@ owner/name, a connector class (its plugin is found in the examples) or a fully m
 
 By default, for each connector, the latest available version on Confluent Hub is used (for Confluent employees, it will also get latest versions for fully managed connectors)
 
-💌 Confluent employees only: for fully managed connectors, use the cc-connect image version for the pcc. You must have a Confluent Github token set with `GITHUB_TOKEN` or `GH_TOKEN` environment variable and also be using Confluent VPN.
+💌 Confluent employees only: for fully managed connectors, use the image version of the fully managed Connect service of the pcc. You must have a Confluent Github token set with `GITHUB_TOKEN` or `GH_TOKEN` environment variable and also be using Confluent VPN.
 
 🎓 Tip: set to " " in order to select the version dynamically (for Confluent plugins, the preview shows the release notes of each version)
 

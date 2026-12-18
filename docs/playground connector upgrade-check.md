@@ -27,7 +27,7 @@ its plugin in the worker.
 Exits with 0 when it is safe, 1 when there is something to review or  
 a breaking change, 2 when it could not check.
 
-☁️ Fully managed: not supported (Confluent upgrades them: playground connector-plugin fm-versions)
+☁️ Fully managed: not supported (Confluent upgrades them)
 
 🍪 Deep dive: https://kafka-docker-playground.io/#/deep-dive-connector-plugin
 

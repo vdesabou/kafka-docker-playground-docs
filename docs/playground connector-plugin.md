@@ -12,7 +12,6 @@ running environment:
 - **search-jar**: which jars ship in it, and which class is where
 - **dependencies**: bundled libraries, and their changes between versions
 - **cve-scan**: known CVEs in its jars, fixed or not by a version
-- **fm-versions**: fully managed: connector version per cc-connect image
 - **config-key**: what a config key does, its default, since when, who sets it
 - **config-diff**: config keys added, removed, changed by an upgrade
 - **sourcecode**: the source at a version, commits and files between two
@@ -39,7 +38,6 @@ playground connector-plugin COMMAND
 - [cve-scan](playground%20connector-plugin%20cve-scan) - 🛡️ Known vulnerabilities (CVE) of the jars of a connector plugin version
 - [dependencies](playground%20connector-plugin%20dependencies) - 📚 Libraries bundled in a connector plugin, and what changed between two versions
 - [display-last-updated](playground%20connector-plugin%20display-last-updated) - 🆕 List last updated connector plugins from confluent hub https://www.confluent.io/hub/
-- [fm-versions](playground%20connector-plugin%20fm-versions) - ☁️ Fully managed connector: the connector version shipped by each cc-connect image (Confluent employees)
 - [info](playground%20connector-plugin%20info) - 🪪 One page on a connector plugin of Confluent Hub
 - [search-jar](playground%20connector-plugin%20search-jar) - ☕ List jars for a connector plugin from confluent hub https://www.confluent.io/hub/
 - [sourcecode](playground%20connector-plugin%20sourcecode) - 🧑‍💻 Open source code url in your browser (or in your editor when used with `--open`)

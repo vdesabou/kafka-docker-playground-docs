@@ -21,10 +21,9 @@ Anything else is searched in the text.
 Without a date, `--connector` or `--grep`, the last 30 days are shown. With  
 `--connector` or `--grep`, the whole history is searched.
 
-⚠️ The release notes are dated, not versioned: to know which connector  
-version a cc-connect image ships, use 'playground connector-plugin  
-fm-versions'. Categories are derived from keywords and links. The feed is  
-cached for one day in /tmp/ccloud-changelog (`--force-refresh`).
+⚠️ The release notes are dated, not versioned. Categories are derived  
+from keywords and links. The feed is cached for one day in  
+/tmp/ccloud-changelog (`--force-refresh`).
 
 🎓 Tip: for Confluent Platform, use `playground cp-changelog`
 

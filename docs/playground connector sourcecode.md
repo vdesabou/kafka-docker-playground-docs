@@ -4,7 +4,7 @@
 
 You can compare different sourcecode versions by specifying `--connector-tag` two times, in such case it will open github in comparison mode
 
-💌 Confluent employees only: for fully managed connectors, use the cc-connect image version for the pcc. You must have a Confluent Github token set with `GITHUB_TOKEN` or `GH_TOKEN` environment variable and also be using Confluent VPN.
+💌 Confluent employees only: for fully managed connectors, use the image version of the fully managed Connect service of the pcc. You must have a Confluent Github token set with `GITHUB_TOKEN` or `GH_TOKEN` environment variable and also be using Confluent VPN.
 
 ☁️ Fully managed: supported (Confluent employees, see above); custom connectors: not supported
 

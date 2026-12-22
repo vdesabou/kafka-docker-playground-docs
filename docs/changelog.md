@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🎛️ connector effective-config: the client configs the tasks of a connector really use, and where each value comes from [#11150](https://github.com/vdesabou/kafka-docker-playground/issues/11150)
 - ⭐🏦 Licensing deep dive and lab, remove ccloud/connect-centralized-license [#11133](https://github.com/vdesabou/kafka-docker-playground/issues/11133)
 - 🧹👽 Turn the KIP-1054 external schemas example into a real test, with the failure it fixes [#11131](https://github.com/vdesabou/kafka-docker-playground/issues/11131)
 - 🧹🏷️ Tag the security group created by the Redshift examples [#11118](https://github.com/vdesabou/kafka-docker-playground/issues/11118)

@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🧪 analyze config: best-practice warnings on worker, broker, producer and consumer .properties files [#11152](https://github.com/vdesabou/kafka-docker-playground/issues/11152)
 - 🧠🎛️ connector effective-config: the client configs the tasks of a connector really use, and where each value comes from [#11150](https://github.com/vdesabou/kafka-docker-playground/issues/11150)
 - ⭐🏦 Licensing deep dive and lab, remove ccloud/connect-centralized-license [#11133](https://github.com/vdesabou/kafka-docker-playground/issues/11133)
 - 🧹👽 Turn the KIP-1054 external schemas example into a real test, with the failure it fixes [#11131](https://github.com/vdesabou/kafka-docker-playground/issues/11131)

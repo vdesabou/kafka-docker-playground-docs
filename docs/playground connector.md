@@ -20,6 +20,7 @@ of each command says whether it does.
 - **offsets get**: where the connector is reading or writing
 - **topics**: the topics a connector is using
 - **show-config**: the configuration actually applied
+- **effective-config**: the producer / consumer / admin configs the tasks really use, and where each value comes from
 - **diff**: config vs a file, a connector or the defaults
 - **reconcile**: did every record reach the table? lost, duplicated, different rows
 - **logs**: connect logs, or the fully managed logs
@@ -93,6 +94,7 @@ playground connector COMMAND
 - [display-leader-name](playground%20connector%20display-leader-name) - 👑 Display Connect Worker leader name using JMX MBean leader-name from kafka.connect:type=connect-worker-rebalance-metrics
 - [display-metrics-api](playground%20connector%20display-metrics-api) - 〽️ Display metrics api for fully managed connector
 - [display-metrics-api-with-grafana](playground%20connector%20display-metrics-api-with-grafana) - 📊 Display metrics api for fully managed connector in Grafana dashboard
+- [effective-config](playground%20connector%20effective-config) - 🎛️ The client configs the connector's tasks really use, and where each value comes from
 - [enable-remote-debugging](playground%20connector%20enable-remote-debugging) - ✨ Enable java remote debugging for the connector.
 - [error-recommendations](playground%20connector%20error-recommendations) - 💡 Show error recommendations for fully managed connectors
 - [flow](playground%20connector%20flow) - 🗺️ Show the flow of the running connectors: source → topic → sinks, with the records, the lag and the DLQ

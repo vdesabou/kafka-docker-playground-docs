@@ -200,6 +200,7 @@ window.KDP_CLI_PAGES = [
   "/playground%20connector%20display-leader-name",
   "/playground%20connector%20display-metrics-api-with-grafana",
   "/playground%20connector%20display-metrics-api",
+  "/playground%20connector%20effective-config",
   "/playground%20connector%20enable-remote-debugging",
   "/playground%20connector%20error-recommendations",
   "/playground%20connector%20flow",

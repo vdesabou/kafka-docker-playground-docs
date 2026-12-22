@@ -4,13 +4,14 @@
 
 `playground connector status` shows where each task runs, not the  
 group. This reads the latest 'Joined group at generation' line of  
-each worker log (the generation, the protocol: eager, compatible or  
+each worker log (its GET /health, the generation, the protocol: eager, compatible or  
 sessioned, the leader, what the worker got and what it had to give  
 back, the scheduled rebalance delay left), counts the rebalances since  
 the worker started, describes the three internal topics and reads the  
 session key from the config topic. Then one ✅ / ⚠️ / ❌ line per  
 problem, with what to do:
 
+- **health**: a worker blocked (GET /health 500: its herder thread does not answer), starting, or gone
 - **cluster**: workers with another group.id or other storage topics (two clusters sharing a topic)
 - **worker configs**: converters, connect.protocol or scheduled.rebalance.max.delay.ms that differ
 - **group**: a worker that never joined, a rebalance in progress or stuck, different generations or leaders, an assignment error

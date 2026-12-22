@@ -1,8 +1,8 @@
-# playground connector display-leader-name
+# playground connect leader
 
 👑 Display Connect Worker leader name using JMX MBean leader-name from kafka.connect:type=connect-worker-rebalance-metrics
 
-This is useful when you have multiple connect workers and want to know which one is the leader.
+This is useful when you have multiple connect workers and want to know which one is the leader. `playground connect describe` shows it too, with the generation and the assignment of each worker (docker only).
 
 For self managed connectors, it reads the leader-name attribute with `playground get-jmx-metrics --container <worker> --domain kafka.connect` on each running connect worker (connect, connect2, connect3, or the connect-N pods on cfk) until one answers.
 
@@ -13,7 +13,7 @@ For Fully Managed connectors, this is not available as JMX is not accessible.
 ## Usage
 
 ```bash
-playground connector display-leader-name [OPTIONS]
+playground connect leader [OPTIONS]
 ```
 
 ## Options
@@ -31,7 +31,7 @@ Default: the `PLAYGROUND_CLUSTER` environment variable, else the value set with 
 ## Examples
 
 ```bash
-playground connector display-leader-name
+playground connect leader
 ```
 
 

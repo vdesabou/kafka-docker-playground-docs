@@ -27,7 +27,6 @@ of each command says whether it does.
 - **error-recommendations**: fixes for a failed fully managed connector
 - **display-metrics-api**: Telemetry API metrics (fully managed)
 - **display-metrics-api-with-grafana**: the same, plotted in Grafana
-- **display-leader-name**: the leader of the connect workers
 - **open-ccloud-connector-in-browser**: its page in the Confluent Cloud console
 - **benchmark**: records per second, vs the previous run
 - **smt test**: what a transform chain does to a record
@@ -49,7 +48,6 @@ of each command says whether it does.
 - **show-config-parameters**: every parameter the plugin accepts
 - **select-config**: pick parameters interactively
 - **snippets**: converter (or data format) and dlq config
-- **plugins**: plugins installed (`--all`: transforms...)
 - **versions**: installed version vs latest on Confluent Hub
 - **sourcecode**: the source on GitHub, grep it, diff versions
 - **open-docs**: open the Confluent documentation
@@ -64,6 +62,9 @@ of each command says whether it does.
 
 - **translate**: self managed config to fully managed config
 - **connect-migration-utility**: discovery, then migrate with the offsets
+
+🏗️ The Connect cluster (workers, leader, health, installed plugins, config  
+topic): playground connect
 
 Without `--connector`, commands apply to every connector of the example,  
 which is usually what you want since most examples run only one.
@@ -91,7 +92,6 @@ playground connector COMMAND
 - [diagnose](playground%20connector%20diagnose) - 🩺 Diagnose a connector in one call: status, errors and progress
 - [diff](playground%20connector%20diff) - 🔀 Diff the config of a running connector with another config
 - [disable-remote-debugging](playground%20connector%20disable-remote-debugging) - 🛑 Disable java remote debugging for the connector.
-- [display-leader-name](playground%20connector%20display-leader-name) - 👑 Display Connect Worker leader name using JMX MBean leader-name from kafka.connect:type=connect-worker-rebalance-metrics
 - [display-metrics-api](playground%20connector%20display-metrics-api) - 〽️ Display metrics api for fully managed connector
 - [display-metrics-api-with-grafana](playground%20connector%20display-metrics-api-with-grafana) - 📊 Display metrics api for fully managed connector in Grafana dashboard
 - [effective-config](playground%20connector%20effective-config) - 🎛️ The client configs the connector's tasks really use, and where each value comes from
@@ -114,7 +114,6 @@ playground connector COMMAND
   - [debug](playground%20connector%20oracle-cdc-xstream%20debug) - 🐞 Execute various SQL commands to debug xstream components
   - [generate-report](playground%20connector%20oracle-cdc-xstream%20generate-report) - ⚙️ Generate and open oracle cdc xstream connector diagnostics
 - [pause](playground%20connector%20pause) - ⏸️ Pause connector
-- [plugins](playground%20connector%20plugins) - 🎨 Show all connector plugins installed. You can also display transforms, converters and predicates using `--all` flag
 - [reconcile](playground%20connector%20reconcile) - 🧮 Compare the records of the topic with the rows of the table: lost, duplicated, different?
 - [restart](playground%20connector%20restart) - ♻️ Restart connector
 - [resume](playground%20connector%20resume) - ⏯️ Resume connector
@@ -137,7 +136,6 @@ playground connector COMMAND
 - [validate](playground%20connector%20validate) - ✅ Validate a connector config without creating the connector
 - [versions](playground%20connector%20versions) - 🧞 Get current and latest versions available on Confluent Hub for connector(s) used in example
 - [wait](playground%20connector%20wait) - ⏳ Wait for connectors to reach a state
-- [worker-health](playground%20connector%20worker-health) - 🩺 Health of the Connect workers (GET /health, KIP-1017)
 
 ## Examples
 

@@ -9,7 +9,7 @@ Connect worker, waits until its REST API answers.
 `--no-wait` returns as soon as the container is started: a worker that  
 cannot finish its startup (the brokers are unreachable) answers 503  
 starting on /health and nothing on /connectors, so waiting for the  
-REST API would always fail. See `playground connector worker-health`.
+REST API would always fail. See `playground connect health`.
 
 ## Usage
 

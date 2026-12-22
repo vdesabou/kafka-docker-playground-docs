@@ -1,4 +1,4 @@
-# playground connector plugins
+# playground connect plugins
 
 🎨 Show all connector plugins installed. You can also display transforms, converters and predicates using `--all` flag
 
@@ -12,7 +12,7 @@ picked up from the plugin path.
 ## Usage
 
 ```bash
-playground connector plugins [OPTIONS]
+playground connect plugins [OPTIONS]
 ```
 
 ## Options
@@ -38,11 +38,11 @@ Default: the `PLAYGROUND_CLUSTER` environment variable, else the value set with 
 ## Examples
 
 ```bash
-playground connector plugins
+playground connect plugins
 ```
 
 ```bash
-playground connector plugins --all
+playground connect plugins --all
 ```
 
 

@@ -1,4 +1,4 @@
-# playground connector worker-health
+# playground connect health
 
 🩺 Health of the Connect workers (GET /health, KIP-1017)
 
@@ -38,7 +38,7 @@ that).
 ## Usage
 
 ```bash
-playground connector worker-health [OPTIONS]
+playground connect health [OPTIONS]
 ```
 
 ## Options
@@ -76,19 +76,19 @@ Default: the `PLAYGROUND_CLUSTER` environment variable, else the value set with 
 ## Examples
 
 ```bash
-playground connector worker-health
+playground connect health
 ```
 
 ```bash
-playground connector worker-health --worker connect2
+playground connect health --worker connect2
 ```
 
 ```bash
-playground connector worker-health --wait-healthy --max-wait 180
+playground connect health --wait-healthy --max-wait 180
 ```
 
 ```bash
-playground connector worker-health --json
+playground connect health --json
 ```
 
 

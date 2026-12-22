@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🎟️ debug kerberos: check Kerberos from a container step by step (KDC, clock, keytab, kinit, service tickets) [#11154](https://github.com/vdesabou/kafka-docker-playground/issues/11154)
 - 🧠🧪 analyze config: best-practice warnings on worker, broker, producer and consumer .properties files [#11152](https://github.com/vdesabou/kafka-docker-playground/issues/11152)
 - 🧠🎛️ connector effective-config: the client configs the tasks of a connector really use, and where each value comes from [#11150](https://github.com/vdesabou/kafka-docker-playground/issues/11150)
 - ⭐🏦 Licensing deep dive and lab, remove ccloud/connect-centralized-license [#11133](https://github.com/vdesabou/kafka-docker-playground/issues/11133)

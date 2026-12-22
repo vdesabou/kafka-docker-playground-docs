@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🏗️ connect describe + config-topic: the worker group and the config topic of a Connect cluster [#11158](https://github.com/vdesabou/kafka-docker-playground/issues/11158)
 - 🧠🪪 debug oauth: check OAuth (OAUTHBEARER) from a container step by step [#11156](https://github.com/vdesabou/kafka-docker-playground/issues/11156)
 - 🧠🎟️ debug kerberos: check Kerberos from a container step by step (KDC, clock, keytab, kinit, service tickets) [#11154](https://github.com/vdesabou/kafka-docker-playground/issues/11154)
 - 🧠🧪 analyze config: best-practice warnings on worker, broker, producer and consumer .properties files [#11152](https://github.com/vdesabou/kafka-docker-playground/issues/11152)

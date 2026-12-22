@@ -307,6 +307,7 @@ window.KDP_CLI_PAGES = [
   "/playground%20debug%20log-level%20get",
   "/playground%20debug%20log-level%20set",
   "/playground%20debug%20log-level",
+  "/playground%20debug%20oauth",
   "/playground%20debug%20resources",
   "/playground%20debug%20tcp-dump",
   "/playground%20debug%20testssl",

@@ -25,6 +25,7 @@ fly when missing, and their output is brought back to your machine.
 - **dns**: fake the DNS answers of a hostname: NXDOMAIN, a wrong ip, a slow resolver
 - **java-debug**: turn on the JVM SSL, Kerberos or class loading traces
 - **kerberos**: check Kerberos step by step: KDC, clock, keytab, kinit, service tickets of the brokers
+- **oauth**: check OAuth (OAUTHBEARER) step by step: token endpoint, token claims against the broker settings, JWKS, allowed URLs
 
 **⏰ It depends on the time**
 
@@ -67,6 +68,7 @@ playground debug COMMAND
 - [log-level](playground%20debug%20log-level) - 🧬 Set log level for any package
   - [get](playground%20debug%20log-level%20get) - 🔎 Get log levels
   - [set](playground%20debug%20log-level%20set) - 🧬 Set the log level of a logger
+- [oauth](playground%20debug%20oauth) - 🪪 Check OAuth (SASL/OAUTHBEARER) from a container, step by step: token endpoint, token, broker validation
 - [resources](playground%20debug%20resources) - 🏋️ Limit the cpus and memory of a running container, or fill its disk: OOM, GC pressure, disk full
 - [tcp-dump](playground%20debug%20tcp-dump) - 🕵️‍♂️ Take a tcp dump (sniffing network)
 - [testssl](playground%20debug%20testssl) - 🔐 Testing TLS/SSL encryption using https://testssl.sh/

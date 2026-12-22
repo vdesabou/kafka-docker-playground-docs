@@ -24,6 +24,7 @@ fly when missing, and their output is brought back to your machine.
 - **degrade-traffic**: add latency, packet loss or corruption with tc
 - **dns**: fake the DNS answers of a hostname: NXDOMAIN, a wrong ip, a slow resolver
 - **java-debug**: turn on the JVM SSL, Kerberos or class loading traces
+- **kerberos**: check Kerberos step by step: KDC, clock, keytab, kinit, service tickets of the brokers
 
 **⏰ It depends on the time**
 
@@ -62,6 +63,7 @@ playground debug COMMAND
 - [heap-dump](playground%20debug%20heap-dump) - 👻 Take a heap dump
 - [java-debug](playground%20debug%20java-debug) - 🤎 JVM arguments for SSL, Kerberos or Class Loading
 - [jscissors](playground%20debug%20jscissors) - ✂️ Trace the calls of any method of a running JVM: arguments, return values, durations, exceptions, call tree
+- [kerberos](playground%20debug%20kerberos) - 🎟️ Check Kerberos from a container, step by step: krb5.conf, KDC, clock, keytab, kinit, service tickets
 - [log-level](playground%20debug%20log-level) - 🧬 Set log level for any package
   - [get](playground%20debug%20log-level%20get) - 🔎 Get log levels
   - [set](playground%20debug%20log-level%20set) - 🧬 Set the log level of a logger

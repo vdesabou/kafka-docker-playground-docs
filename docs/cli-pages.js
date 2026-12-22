@@ -303,6 +303,7 @@ window.KDP_CLI_PAGES = [
   "/playground%20debug%20heap-dump",
   "/playground%20debug%20java-debug",
   "/playground%20debug%20jscissors",
+  "/playground%20debug%20kerberos",
   "/playground%20debug%20log-level%20get",
   "/playground%20debug%20log-level%20set",
   "/playground%20debug%20log-level",

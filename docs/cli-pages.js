@@ -46,6 +46,7 @@ window.KDP_CLI_PAGES = [
   "/playground%20account%20zendesk%20setup",
   "/playground%20account%20zendesk",
   "/playground%20account",
+  "/playground%20analyze%20config",
   "/playground%20analyze%20flight-recorder",
   "/playground%20analyze%20gc-logs",
   "/playground%20analyze%20heap-dump",

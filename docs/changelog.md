@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🔑 playground account ccloud setup --rotate-keys: new expiring API keys for every stored key [#11165](https://github.com/vdesabou/kafka-docker-playground/issues/11165)
 - 🧠🏗️ move worker-level commands to playground connect: health, leader, plugins [#11160](https://github.com/vdesabou/kafka-docker-playground/issues/11160)
 - 🧠🏗️ connect describe + config-topic: the worker group and the config topic of a Connect cluster [#11158](https://github.com/vdesabou/kafka-docker-playground/issues/11158)
 - 🧠🪪 debug oauth: check OAuth (OAUTHBEARER) from a container step by step [#11156](https://github.com/vdesabou/kafka-docker-playground/issues/11156)

@@ -11,7 +11,7 @@ Your preferences, kept between sessions:
 - **cleanup-ccloud-resources-after-run delete the Confluent Cloud connectors**: and topics of the last ccloud run on stop and before the next run (ask, true or false)
 - **check-and-update-repo-version**: warn when your clone is out of date
 - **account-check-before-run**: playground account `<provider>` check before the run (true by default)
-- **ccloud-api-key-expiration-days**: lifetime of the Confluent Cloud API keys the playground stores and reuses (30 by default, 0: no expiration)
+- **ccloud-api-key-expiration-days**: lifetime of the Confluent Cloud API keys the playground stores and reuses (60 by default, 0: no expiration)
 - **run-log true|false**: write a masked log of each `playground run` to share it
 - **run-log-folder `<dir>`**: where to write the run logs
 - **open-diagnose-report-on-failure**: open the HTML report of the 'connector diagnose' run when a connector fails (true or false)

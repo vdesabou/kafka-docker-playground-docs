@@ -11,6 +11,7 @@ Your preferences, kept between sessions:
 - **cleanup-ccloud-resources-after-run delete the Confluent Cloud connectors**: and topics of the last ccloud run on stop and before the next run (ask, true or false)
 - **check-and-update-repo-version**: warn when your clone is out of date
 - **account-check-before-run**: playground account `<provider>` check before the run (true by default)
+- **ccloud-api-key-expiration-days**: lifetime of the Confluent Cloud API keys the playground stores and reuses (30 by default, 0: no expiration)
 - **run-log true|false**: write a masked log of each `playground run` to share it
 - **run-log-folder `<dir>`**: where to write the run logs
 - **open-diagnose-report-on-failure**: open the HTML report of the 'connector diagnose' run when a connector fails (true or false)
@@ -30,6 +31,7 @@ playground config COMMAND
 ## Commands
 
 - [account-check-before-run](playground%20config%20account-check-before-run) - 🩺 When running an example of a provider (gcp, azure, aws, snowflake, salesforce, servicenow, databricks, zendesk, jira, marketo, clickhouse, couchbase, mongodb-atlas, pagerduty), call playground account `<provider>` check first: a login that does not work stops the run in a few seconds instead of failing minutes later. True by default, never done in CI.
+- [ccloud-api-key-expiration-days](playground%20config%20ccloud-api-key-expiration-days) - ⏳ lifetime in days of the Confluent Cloud API keys that the playground stores and reuses: `CLUSTER_CREDS` and `SCHEMA_REGISTRY_CREDS` (playground.ini, the cluster configs cache, playground account ccloud setup) and the Flink API key of playground flink sql
 - [check-and-update-repo-version](playground%20config%20check-and-update-repo-version) - 🔄 Warn when your clone of the repository is more than 3 days old, before running an example
 - [cleanup-ccloud-resources-after-run](playground%20config%20cleanup-ccloud-resources-after-run) - 🧹 delete the Confluent Cloud resources left by the last ccloud example
 - [clipboard](playground%20config%20clipboard) - 📋 Copy the connector config to the clipboard (macOS only)

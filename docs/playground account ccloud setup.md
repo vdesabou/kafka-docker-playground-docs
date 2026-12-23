@@ -21,7 +21,17 @@ others on `--default-cloud`).
 
 Run it again any time: what exists is reused (same names), API keys  
 already stored in the profile are kept when they still belong to the  
-cluster, and only what is missing is created. `--dry-run` shows the plan.
+cluster and don't expire within 7 days, and only what is missing is  
+created. `--dry-run` shows the plan. New keys expire after  
+`playground config ccloud-api-key-expiration-days` days (30 by default).
+
+🔁 `--rotate-keys` replaces every stored key (the Kafka key of each `--cloud`  
+cluster and the Schema Registry key) with a new expiring one, also pushed  
+to the GitHub Actions secrets when secrets.github-repo is set: to move  
+keys created without an expiration to rotated ones, or after a key was  
+exposed. The old keys are not deleted (a running environment or CI may  
+still use them): the command prints the 'confluent api-key delete' to  
+run once nothing uses them anymore.
 
 Names matter for the cleanup: 'cloud-resources cleanup `--resource` ccloud'  
 deletes all the topics of clusters named pg-`<user>`-\* (yours), never the  
@@ -102,10 +112,22 @@ keep `AWS_REGION` equal to it.
 
 🔎 Show what would be created and stored, without creating nor storing anything
 
+#### `--rotate-keys`
+
+🔁 Replace every stored API key (Kafka key of each `--cloud` cluster, Schema Registry key) with a new expiring one; the old keys are kept until you delete them (the command prints how)
+
 ## Examples
 
 ```bash
 playground account ccloud setup --dry-run
+```
+
+```bash
+playground account ccloud setup --rotate-keys --dry-run
+```
+
+```bash
+playground account ccloud setup --rotate-keys --cloud aws --cloud gcp --cloud azure --cloud databricks
 ```
 
 ```bash

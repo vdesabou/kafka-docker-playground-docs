@@ -3,6 +3,7 @@
 ## December 2026
 ##### 🌟 Enhancements
 
+- 🧠🔑 stored Confluent Cloud API keys: replaced before the 30-day expiration warning emails [#11169](https://github.com/vdesabou/kafka-docker-playground/issues/11169)
 - 🧠🔑 rotate CONFLUENT\_CLOUD\_API\_KEY and AUDIT\_LOG\_CLUSTER\_API\_KEY too (--rotate-keys and automatic renewal) [#11167](https://github.com/vdesabou/kafka-docker-playground/issues/11167)
 - 🧠🔑 playground account ccloud setup --rotate-keys: new expiring API keys for every stored key [#11165](https://github.com/vdesabou/kafka-docker-playground/issues/11165)
 - 🧠🏗️ move worker-level commands to playground connect: health, leader, plugins [#11160](https://github.com/vdesabou/kafka-docker-playground/issues/11160)

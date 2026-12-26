@@ -613,7 +613,7 @@ Using Multi-Data-Center setup with 🇺🇸 and 🇪🇺 clusters
 ## 👾 Other Playgrounds
 
 - 🧠 [CLI examples](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/cli) &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI fail](https://img.shields.io/badge/3/4-fail!-red)](https://github.com/vdesabou/kafka-docker-playground/issues/11183)  
-- 🍪 [Deep dive labs](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/deep-dive-labs): the hands-on labs of the [Deep dives](https://kafka-docker-playground.io/#/deep-dives), with assertions on the outputs the pages quote &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI ok](https://img.shields.io/badge/38/38-ok!-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/48958318573/job/150581412786)  [![CP 8.4.1](https://img.shields.io/badge/1/38-CP%208.4.1-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/51681850125/job/159758956159) 
+- 🍪 [Deep dive labs](https://github.com/vdesabou/kafka-docker-playground/tree/master/other/deep-dive-labs): the hands-on labs of the [Deep dives](https://kafka-docker-playground.io/#/deep-dives), with assertions on the outputs the pages quote &nbsp; ![arm64](https://img.shields.io/badge/arm64-native%20support-green) [![CI ok](https://img.shields.io/badge/38/38-ok!-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/52013642544/job/160821567429)  [![CP 8.4.1](https://img.shields.io/badge/1/38-CP%208.4.1-green)](https://github.com/vdesabou/kafka-docker-playground/actions/runs/51681850125/job/159758956159) 
 
 ## ☁️ Confluent Cloud
 

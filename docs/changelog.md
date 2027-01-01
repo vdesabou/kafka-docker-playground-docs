@@ -1,5 +1,11 @@
 # 📜 Change Log
 
+## January 2027
+##### 🐛 Bugs
+
+- 🐛🧭 find-command: the synonym oom matches TooManyTasksException (connector status first for memory questions) [#11191](https://github.com/vdesabou/kafka-docker-playground/issues/11191)
+- 🐛🐳 ClickHouse examples: the clickhouse-server image has no shell any more (failed to exec 'bash') [#11190](https://github.com/vdesabou/kafka-docker-playground/issues/11190)
+
 ## December 2026
 ##### 🌟 Enhancements
 

@@ -1,6 +1,10 @@
 # 📜 Change Log
 
 ## January 2027
+##### 🌟 Enhancements
+
+- 👾⬆️ Upgrade playground to default CP 8.4.2 [#11188](https://github.com/vdesabou/kafka-docker-playground/issues/11188)
+
 ##### 🐛 Bugs
 
 - 🐛🔥 get-ci-result: a failed GitHub search is reported as "no open CI issue" with a ✅ [#11194](https://github.com/vdesabou/kafka-docker-playground/issues/11194)
